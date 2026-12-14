@@ -3828,127 +3828,127 @@ msgid "filament.livewire.rating.noRating"
 msgstr "No rating submitted yet"
 
 msgid "djangoStrings.open"
-msgstr "ì´ë¦¼"
+msgstr "열림"
 
 msgid "djangoStrings.inProgress"
-msgstr "ì§í ì¤"
+msgstr "진행 중"
 
 msgid "djangoStrings.waitingOnCustomer"
-msgstr "ê³ ê° ëê¸°"
+msgstr "고객 대기"
 
 msgid "djangoStrings.waitingOnAgent"
-msgstr "ìë´ì ëê¸°"
+msgstr "상담원 대기"
 
 msgid "djangoStrings.escalated"
-msgstr "ìì¤ì»¬ë ì´ìë¨"
+msgstr "에스컬레이션됨"
 
 msgid "djangoStrings.resolved"
-msgstr "í´ê²°ë¨"
+msgstr "해결됨"
 
 msgid "djangoStrings.closed"
-msgstr "ì¢ë£"
+msgstr "종료"
 
 msgid "djangoStrings.reopened"
-msgstr "ì¬ê°ë¨"
+msgstr "재개됨"
 
 msgid "djangoStrings.low"
-msgstr "ë®ì"
+msgstr "낮음"
 
 msgid "djangoStrings.medium"
-msgstr "ë³´íµ"
+msgstr "보통"
 
 msgid "djangoStrings.high"
-msgstr "ëì"
+msgstr "높음"
 
 msgid "djangoStrings.urgent"
-msgstr "ê¸´ê¸"
+msgstr "긴급"
 
 msgid "djangoStrings.critical"
-msgstr "ì¬ê°"
+msgstr "심각"
 
 msgid "djangoStrings.reply"
-msgstr "ëµë³"
+msgstr "답변"
 
 msgid "djangoStrings.internalNote"
-msgstr "ë´ë¶ ë©ëª¨"
+msgstr "내부 메모"
 
 msgid "djangoStrings.system"
-msgstr "ìì¤í"
+msgstr "시스템"
 
 msgid "djangoStrings.created"
-msgstr "ìì±ë¨"
+msgstr "생성됨"
 
 msgid "djangoStrings.statusChanged"
-msgstr "ìí ë³ê²½"
+msgstr "상태 변경"
 
 msgid "djangoStrings.priorityChanged"
-msgstr "ì°ì ìì ë³ê²½"
+msgstr "우선순위 변경"
 
 msgid "djangoStrings.assigned"
-msgstr "í ë¹ë¨"
+msgstr "할당됨"
 
 msgid "djangoStrings.unassigned"
-msgstr "ë¯¸í ë¹"
+msgstr "미할당"
 
 msgid "djangoStrings.replyAdded"
-msgstr "ëµë³ ì¶ê°ë¨"
+msgstr "답변 추가됨"
 
 msgid "djangoStrings.noteAdded"
-msgstr "ë©ëª¨ ì¶ê°ë¨"
+msgstr "메모 추가됨"
 
 msgid "djangoStrings.tagAdded"
-msgstr "íê·¸ ì¶ê°ë¨"
+msgstr "태그 추가됨"
 
 msgid "djangoStrings.tagRemoved"
-msgstr "íê·¸ ì ê±°ë¨"
+msgstr "태그 제거됨"
 
 msgid "djangoStrings.departmentChanged"
-msgstr "ë¶ì ë³ê²½"
+msgstr "부서 변경"
 
 msgid "djangoStrings.slaBreached"
-msgstr "SLA ìë°"
+msgstr "SLA 위반"
 
 msgid "djangoStrings.attachmentAdded"
-msgstr "ì²¨ë¶íì¼ ì¶ê°ë¨"
+msgstr "첨부파일 추가됨"
 
 msgid "djangoStrings.merged"
-msgstr "ë³í©ë¨"
+msgstr "병합됨"
 
 msgid "djangoStrings.slaBreach"
-msgstr "SLA ìë°"
+msgstr "SLA 위반"
 
 msgid "djangoStrings.priorityChange"
-msgstr "ì°ì ìì ë³ê²½"
+msgstr "우선순위 변경"
 
 msgid "djangoStrings.noResponse"
-msgstr "ìëµ ìì"
+msgstr "응답 없음"
 
 msgid "djangoStrings.customerReply"
-msgstr "ê³ ê° ëµë³"
+msgstr "고객 답변"
 
 msgid "djangoStrings.timeBased"
-msgstr "ìê° ê¸°ë°"
+msgstr "시간 기반"
 
 msgid "djangoStrings.pending"
-msgstr "ëê¸° ì¤"
+msgstr "대기 중"
 
 msgid "djangoStrings.processed"
-msgstr "ì²ë¦¬ë¨"
+msgstr "처리됨"
 
 msgid "djangoStrings.failed"
-msgstr "ì¤í¨"
+msgstr "실패"
 
 msgid "djangoStrings.spam"
-msgstr "ì¤í¸"
+msgstr "스팸"
 
 msgid "djangoStrings.slaPolicy"
-msgstr "SLA ì ì±"
+msgstr "SLA 정책"
 
 msgid "djangoStrings.slaPolicies"
-msgstr "SLA ì ì±"
+msgstr "SLA 정책"
 
 msgid "djangoStrings.ticketActivities"
-msgstr "í°ì¼ íë"
+msgstr "티켓 활동"
 
 msgid "djangoStrings.mapOfPriorityToHoursEGLow24Medium8High4Urgent1Critical05"
 msgstr "Map of priority to hours, e.g. {\\\"low\\\": 24, \\\"medium\\\": 8, \\\"high\\\": 4, \\\"urgent\\\": 1, \\\"critical\\\": 0.5}"
@@ -3975,127 +3975,127 @@ msgid "djangoStrings.ratingFrom1To5"
 msgstr "Rating from 1 to 5"
 
 msgid "djangoStrings.youDoNotHavePermissionToAccessTheAgentDashboard"
-msgstr "ìë´ì ëìë³´ëì ì ê·¼í  ê¶íì´ ììµëë¤."
+msgstr "상담원 대시보드에 접근할 권한이 없습니다."
 
 msgid "djangoStrings.youDoNotHavePermissionToAccessTheAdminArea"
-msgstr "ê´ë¦¬ì ìì­ì ì ê·¼í  ê¶íì´ ììµëë¤."
+msgstr "관리자 영역에 접근할 권한이 없습니다."
 
 msgid "djangoStrings.methodNotAllowed"
-msgstr "íì©ëì§ ìë ë©ìë"
+msgstr "허용되지 않는 메서드"
 
 msgid "djangoStrings.ticketNotFound"
-msgstr "í°ì¼ì ì°¾ì ì ìì"
+msgstr "티켓을 찾을 수 없음"
 
 msgid "djangoStrings.agentAccessRequired"
-msgstr "ìë´ì ì ê·¼ ê¶íì´ íìí©ëë¤."
+msgstr "상담원 접근 권한이 필요합니다."
 
 msgid "djangoStrings.adminAccessRequired"
-msgstr "ê´ë¦¬ì ì ê·¼ ê¶íì´ íìí©ëë¤."
+msgstr "관리자 접근 권한이 필요합니다."
 
 msgid "djangoStrings.subjectIsRequired"
-msgstr "ì ëª©ì íììëë¤."
+msgstr "제목은 필수입니다."
 
 msgid "djangoStrings.descriptionIsRequired"
-msgstr "ì¤ëªì íììëë¤."
+msgstr "설명은 필수입니다."
 
 msgid "djangoStrings.youCannotViewThisTicket"
-msgstr "ì´ í°ì¼ì ë³¼ ì ììµëë¤."
+msgstr "이 티켓을 볼 수 없습니다."
 
 msgid "djangoStrings.youCannotReplyToThisTicket"
-msgstr "ì´ í°ì¼ì ëµë³í  ì ììµëë¤."
+msgstr "이 티켓에 답변할 수 없습니다."
 
 msgid "djangoStrings.youCannotCloseThisTicket"
-msgstr "ì´ í°ì¼ì ì¢ë£í  ì ììµëë¤."
+msgstr "이 티켓을 종료할 수 없습니다."
 
 msgid "djangoStrings.youCannotReopenThisTicket"
-msgstr "ì´ í°ì¼ì ì¬ê°í  ì ììµëë¤."
+msgstr "이 티켓을 재개할 수 없습니다."
 
 msgid "djangoStrings.youCanOnlyRateResolvedOrClosedTickets"
-msgstr "í´ê²°ëìê±°ë ì¢ë£ë í°ì¼ë§ íê°í  ì ììµëë¤."
+msgstr "해결되었거나 종료된 티켓만 평가할 수 있습니다."
 
 msgid "djangoStrings.thisTicketHasAlreadyBeenRated"
-msgstr "ì´ í°ì¼ì ì´ë¯¸ íê°ëììµëë¤."
+msgstr "이 티켓은 이미 평가되었습니다."
 
 msgid "djangoStrings.ratingMustBeBetween1And5"
-msgstr "íê°ë 1ìì 5 ì¬ì´ì¬ì¼ í©ëë¤."
+msgstr "평가는 1에서 5 사이여야 합니다."
 
 msgid "djangoStrings.invalidRatingValue"
-msgstr "ìëª»ë íê° ê°ìëë¤."
+msgstr "잘못된 평가 값입니다."
 
 msgid "djangoStrings.youCannotUpdateThisTicket"
-msgstr "ì´ í°ì¼ì ìë°ì´í¸í  ì ììµëë¤."
+msgstr "이 티켓을 업데이트할 수 없습니다."
 
 msgid "djangoStrings.agentNotFound"
-msgstr "ìë´ìì ì°¾ì ì ìì"
+msgstr "상담원을 찾을 수 없음"
 
 msgid "djangoStrings.invalidStatus"
-msgstr "ìëª»ë ìíìëë¤."
+msgstr "잘못된 상태입니다."
 
 msgid "djangoStrings.invalidPriority"
-msgstr "ìëª»ë ì°ì ìììëë¤."
+msgstr "잘못된 우선순위입니다."
 
 msgid "djangoStrings.onlyInternalNotesCanBePinned"
-msgstr "ë´ë¶ ë©ëª¨ë§ ê³ ì í  ì ììµëë¤."
+msgstr "내부 메모만 고정할 수 있습니다."
 
 msgid "djangoStrings.macroNotFound"
-msgstr "ë§¤í¬ë¡ë¥¼ ì°¾ì ì ìì"
+msgstr "매크로를 찾을 수 없음"
 
 msgid "djangoStrings.replyNotFound"
-msgstr "ëµë³ì ì°¾ì ì ìì"
+msgstr "답변을 찾을 수 없음"
 
 msgid "djangoStrings.guestTicketsAreNotEnabled"
-msgstr "ê²ì¤í¸ í°ì¼ì´ íì±íëì§ ìììµëë¤."
+msgstr "게스트 티켓이 활성화되지 않았습니다."
 
 msgid "djangoStrings.nameIsRequired"
-msgstr "ì´ë¦ì íììëë¤."
+msgstr "이름은 필수입니다."
 
 msgid "djangoStrings.emailIsRequired"
-msgstr "ì´ë©ì¼ì íììëë¤."
+msgstr "이메일은 필수입니다."
 
 msgid "djangoStrings.ticketNotFoundee570b"
-msgstr "í°ì¼ì ì°¾ì ì ììµëë¤."
+msgstr "티켓을 찾을 수 없습니다."
 
 msgid "djangoStrings.thisTicketIsClosed"
-msgstr "ì´ í°ì¼ì ì¢ë£ëììµëë¤."
+msgstr "이 티켓은 종료되었습니다."
 
 msgid "djangoStrings.departmentNotFound"
-msgstr "ë¶ìë¥¼ ì°¾ì ì ìì"
+msgstr "부서를 찾을 수 없음"
 
 msgid "djangoStrings.slaPolicyNotFound"
-msgstr "SLA ì ì±ì ì°¾ì ì ìì"
+msgstr "SLA 정책을 찾을 수 없음"
 
 msgid "djangoStrings.escalationRuleNotFound"
-msgstr "ìì¤ì»¬ë ì´ì ê·ì¹ì ì°¾ì ì ìì"
+msgstr "에스컬레이션 규칙을 찾을 수 없음"
 
 msgid "djangoStrings.tagNotFound"
-msgstr "íê·¸ë¥¼ ì°¾ì ì ìì"
+msgstr "태그를 찾을 수 없음"
 
 msgid "djangoStrings.cannedResponseNotFound"
-msgstr "ì í ìëµì ì°¾ì ì ìì"
+msgstr "정형 응답을 찾을 수 없음"
 
 msgid "djangoStrings.titleIsRequired"
-msgstr "ì ëª©ì íììëë¤."
+msgstr "제목은 필수입니다."
 
 msgid "djangoStrings.inboundEmailProcessingIsDisabled"
-msgstr "ìì  ì´ë©ì¼ ì²ë¦¬ê° ë¹íì±íëì´ ììµëë¤."
+msgstr "수신 이메일 처리가 비활성화되어 있습니다."
 
 msgid "djangoStrings.requestVerificationFailed"
-msgstr "ìì²­ ì¸ì¦ì ì¤í¨íìµëë¤."
+msgstr "요청 인증에 실패했습니다."
 
 msgid "djangoStrings.newTicketPercentSubjectS"
-msgstr "ì í°ì¼: {subject}"
+msgstr "새 티켓: {subject}"
 
 msgid "djangoStrings.newReplyOnPercentSubjectS"
-msgstr "ì ëµë³: {subject}"
+msgstr "새 답변: {subject}"
 
 msgid "djangoStrings.customerReplyOnPercentSubjectS"
-msgstr "ê³ ê° ëµë³: {subject}"
+msgstr "고객 답변: {subject}"
 
 msgid "djangoStrings.ticketAssignedToYouPercentSubjectS"
-msgstr "í°ì¼ì´ í ë¹ëììµëë¤: {subject}"
+msgstr "티켓이 할당되었습니다: {subject}"
 
 msgid "djangoStrings.statusUpdatedPercentSubjectS"
-msgstr "ìí ìë°ì´í¸: {subject}"
+msgstr "상태 업데이트: {subject}"
 
 msgid "djangoStrings.percentBreachTypeSPercentSubjectS"
 msgstr "{breach_type}: {subject}"
@@ -4140,25 +4140,25 @@ msgid "djangoStrings.escalationEvaluationCompletePercentCountDActionsTaken"
 msgstr "Escalation evaluation complete: %(count)d actions taken."
 
 msgid "djangoStrings.newSupportTicketCreated"
-msgstr "ì ì§ì í°ì¼ ìì±ë¨"
+msgstr "새 지원 티켓 생성됨"
 
 msgid "djangoStrings.yourSupportTicketHasBeenCreatedSuccessfully"
-msgstr "ì§ì í°ì¼ì´ ì±ê³µì ì¼ë¡ ìì±ëììµëë¤."
+msgstr "지원 티켓이 성공적으로 생성되었습니다."
 
 msgid "djangoStrings.reference"
-msgstr "ì°¸ì¡°:"
+msgstr "참조:"
 
 msgid "djangoStrings.subject"
-msgstr "ì ëª©:"
+msgstr "제목:"
 
 msgid "djangoStrings.priority"
-msgstr "ì°ì ìì:"
+msgstr "우선순위:"
 
 msgid "djangoStrings.status"
-msgstr "ìí:"
+msgstr "상태:"
 
 msgid "djangoStrings.description"
-msgstr "ì¤ëª:"
+msgstr "설명:"
 
 msgid "djangoStrings.ourTeamWillReviewYourTicketShortlyYouWillReceiveUpdatesAsYourTicketProgresses"
 msgstr "Our team will review your ticket shortly. You will receive updates as your ticket progresses."
@@ -4167,7 +4167,7 @@ msgid "djangoStrings.thisIsAnAutomatedMessageFromTheSupportSystemPleaseDoNotRepl
 msgstr "This is an automated message from the support system. Please do not reply directly to this email."
 
 msgid "djangoStrings.newReplyOnTicket"
-msgstr "í°ì¼ì ì ëµë³"
+msgstr "티켓에 새 답변"
 
 msgid "djangoStrings.aNewReplyHasBeenAdded"
 msgstr "A new reply has been added:"
@@ -4176,13 +4176,13 @@ msgid "djangoStrings.logInToYourAccountToViewTheFullConversationAndRespond"
 msgstr "Log in to your account to view the full conversation and respond."
 
 msgid "djangoStrings.ticketAssignedToYou"
-msgstr "í°ì¼ì´ í ë¹ëììµëë¤"
+msgstr "티켓이 할당되었습니다"
 
 msgid "djangoStrings.aSupportTicketHasBeenAssignedToYou"
-msgstr "ì§ì í°ì¼ì´ í ë¹ëììµëë¤."
+msgstr "지원 티켓이 할당되었습니다."
 
 msgid "djangoStrings.department"
-msgstr "ë¶ì:"
+msgstr "부서:"
 
 msgid "djangoStrings.pleaseReviewAndRespondToThisTicketAtYourEarliestConvenience"
 msgstr "Please review and respond to this ticket at your earliest convenience."
@@ -4191,19 +4191,19 @@ msgid "djangoStrings.thisIsAnAutomatedMessageFromTheSupportSystem"
 msgstr "This is an automated message from the support system."
 
 msgid "djangoStrings.ticketStatusUpdated"
-msgstr "í°ì¼ ìí ìë°ì´í¸ë¨"
+msgstr "티켓 상태 업데이트됨"
 
 msgid "djangoStrings.logInToYourAccountToViewTheFullDetailsOfYourTicket"
 msgstr "Log in to your account to view the full details of your ticket."
 
 msgid "djangoStrings.slaBreachAlert"
-msgstr "SLA ìë° ìë¦¼"
+msgstr "SLA 위반 알림"
 
 msgid "djangoStrings.breachType"
-msgstr "ìë° ì í:"
+msgstr "위반 유형:"
 
 msgid "djangoStrings.assignedTo"
-msgstr "ë´ë¹ì:"
+msgstr "담당자:"
 
 msgid "djangoStrings.immediateActionIsRequired"
 msgstr "Immediate action is required."
@@ -4215,10 +4215,10 @@ msgid "djangoStrings.thisIsAnAutomatedSlaMonitoringAlertFromTheSupportSystem"
 msgstr "This is an automated SLA monitoring alert from the support system."
 
 msgid "djangoStrings.ticketEscalated"
-msgstr "í°ì¼ ìì¤ì»¬ë ì´ìë¨"
+msgstr "티켓 에스컬레이션됨"
 
 msgid "djangoStrings.reason"
-msgstr "ì¬ì :"
+msgstr "사유:"
 
 msgid "djangoStrings.thisTicketRequiresImmediateAttentionPleaseReviewAndTakeAction"
 msgstr "This ticket requires immediate attention. Please review and take action."
@@ -4227,7 +4227,7 @@ msgid "djangoStrings.thisIsAnAutomatedEscalationAlertFromTheSupportSystem"
 msgstr "This is an automated escalation alert from the support system."
 
 msgid "djangoStrings.ticketResolved"
-msgstr "í°ì¼ í´ê²°ë¨"
+msgstr "티켓 해결됨"
 
 msgid "djangoStrings.ifYouBelieveThisIssueIsNotFullyResolvedYouCanReopenTheTicketByLoggingIntoYourAccount"
 msgstr "If you believe this issue is not fully resolved, you can reopen the ticket by logging into your account."
@@ -4236,7 +4236,7 @@ msgid "djangoStrings.thankYouForReachingOutToUsWeHopeWeWereAbleToHelp"
 msgstr "Thank you for reaching out to us. We hope we were able to help!"
 
 msgid "djangoStrings.escalatedSupport"
-msgstr "Escalated ì§ì"
+msgstr "Escalated 지원"
 
 msgid "wordpressStrings.percent1SOfPercent2S"
 msgstr "{arg1} of {arg2}"
@@ -4440,7 +4440,7 @@ msgid "wordpressStrings.assignToAgent"
 msgstr "Assign to Agent"
 
 msgid "wordpressStrings.assigned"
-msgstr "í ë¹ë¨"
+msgstr "할당됨"
 
 msgid "wordpressStrings.assignedUnassigned"
 msgstr "Assigned / Unassigned"
@@ -4551,7 +4551,7 @@ msgid "wordpressStrings.closeTicket"
 msgstr "Close Ticket"
 
 msgid "wordpressStrings.closed"
-msgstr "ì¢ë£"
+msgstr "종료"
 
 msgid "wordpressStrings.closede23070"
 msgstr "Closed:"
@@ -4605,7 +4605,7 @@ msgid "wordpressStrings.created0c78da"
 msgstr "Created:"
 
 msgid "wordpressStrings.critical"
-msgstr "ì¬ê°"
+msgstr "심각"
 
 msgid "wordpressStrings.dark"
 msgstr "Dark"
@@ -4710,7 +4710,7 @@ msgid "wordpressStrings.enterConditionsAsAJsonArrayEachConditionShouldHaveFieldO
 msgstr "Enter conditions as a JSON array. Each condition should have \\\"field\\\", \\\"operator\\\", and \\\"value\\\" keys."
 
 msgid "wordpressStrings.escalated"
-msgstr "ìì¤ì»¬ë ì´ìë¨"
+msgstr "에스컬레이션됨"
 
 msgid "wordpressStrings.escalatedSettings"
 msgstr "Escalated Settings"
@@ -4818,7 +4818,7 @@ msgid "wordpressStrings.guestTicketsAreNotAvailable"
 msgstr "Guest tickets are not available."
 
 msgid "wordpressStrings.high"
-msgstr "ëì"
+msgstr "높음"
 
 msgid "wordpressStrings.hoursSinceAssigned"
 msgstr "Hours Since Assigned"
@@ -4845,7 +4845,7 @@ msgid "wordpressStrings.ifUncheckedOnlyYouCanUseThisMacro"
 msgstr "If unchecked, only you can use this macro."
 
 msgid "wordpressStrings.inProgress"
-msgstr "ì§í ì¤"
+msgstr "진행 중"
 
 msgid "wordpressStrings.inboundEmail"
 msgstr "Inbound Email"
@@ -4905,7 +4905,7 @@ msgid "wordpressStrings.light"
 msgstr "Light"
 
 msgid "wordpressStrings.low"
-msgstr "ë®ì"
+msgstr "낮음"
 
 msgid "wordpressStrings.lowerNumbersExecuteFirst"
 msgstr "Lower numbers execute first."
@@ -4944,7 +4944,7 @@ msgid "wordpressStrings.maximumFileSizeForAttachmentsInKilobytes1024010Mb"
 msgstr "Maximum file size for attachments in kilobytes (10240 = 10 MB)."
 
 msgid "wordpressStrings.medium"
-msgstr "ë³´íµ"
+msgstr "보통"
 
 msgid "wordpressStrings.myTickets"
 msgstr "My Tickets"
@@ -5031,7 +5031,7 @@ msgid "wordpressStrings.numberOfDaysAfterWhichResolvedTicketsAreAutomaticallyClo
 msgstr "Number of days after which resolved tickets are automatically closed."
 
 msgid "wordpressStrings.open"
-msgstr "ì´ë¦¼"
+msgstr "열림"
 
 msgid "wordpressStrings.openTickets"
 msgstr "Open Tickets"
@@ -5136,7 +5136,7 @@ msgid "wordpressStrings.referencePercentS"
 msgstr "Reference: {value}"
 
 msgid "wordpressStrings.reopened"
-msgstr "ì¬ê°ë¨"
+msgstr "재개됨"
 
 msgid "wordpressStrings.replied"
 msgstr "Replied"
@@ -5172,7 +5172,7 @@ msgid "wordpressStrings.resolutionSlaBreached"
 msgstr "Resolution SLA breached"
 
 msgid "wordpressStrings.resolved"
-msgstr "í´ê²°ë¨"
+msgstr "해결됨"
 
 msgid "wordpressStrings.resolved5a8b9c"
 msgstr "Resolved:"
@@ -5427,7 +5427,7 @@ msgid "wordpressStrings.urlToSendWebhookNotificationsForTicketEvents"
 msgstr "URL to send webhook notifications for ticket events."
 
 msgid "wordpressStrings.unassignede57016"
-msgstr "ë¯¸í ë¹"
+msgstr "미할당"
 
 msgid "wordpressStrings.unauthorized"
 msgstr "Unauthorized."
@@ -5469,7 +5469,7 @@ msgid "wordpressStrings.updated"
 msgstr "Updated:"
 
 msgid "wordpressStrings.urgent"
-msgstr "ê¸´ê¸"
+msgstr "긴급"
 
 msgid "wordpressStrings.user"
 msgstr "User"
@@ -5493,10 +5493,10 @@ msgid "wordpressStrings.visibility"
 msgstr "Visibility"
 
 msgid "wordpressStrings.waitingOnAgent"
-msgstr "ìë´ì ëê¸°"
+msgstr "상담원 대기"
 
 msgid "wordpressStrings.waitingOnCustomer"
-msgstr "ê³ ê° ëê¸°"
+msgstr "고객 대기"
 
 msgid "wordpressStrings.webhookSecret"
 msgstr "Webhook Secret"

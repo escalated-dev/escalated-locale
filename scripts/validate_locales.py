@@ -26,6 +26,9 @@ def main():
     locales = {}
     for path in locale_files:
         locales[path.stem] = json.loads(path.read_text(encoding="utf-8"))
+        for key, value in flatten(locales[path.stem]).items():
+            if isinstance(value, str) and any(0x7f <= ord(ch) <= 0x9f for ch in value):
+                raise ValueError(f"{path.name}: unexpected control character in {key}")
     english_keys = set(flatten(locales["en"]))
     warnings = []
     for locale, data in sorted(locales.items()):

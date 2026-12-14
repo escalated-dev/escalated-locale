@@ -3828,127 +3828,127 @@ msgid "filament.livewire.rating.noRating"
 msgstr "No rating submitted yet"
 
 msgid "djangoStrings.open"
-msgstr "ãªã¼ãã³"
+msgstr "オープン"
 
 msgid "djangoStrings.inProgress"
-msgstr "å¯¾å¿ä¸­"
+msgstr "対応中"
 
 msgid "djangoStrings.waitingOnCustomer"
-msgstr "é¡§å®¢å¾ã¡"
+msgstr "顧客待ち"
 
 msgid "djangoStrings.waitingOnAgent"
-msgstr "ã¨ã¼ã¸ã§ã³ãå¾ã¡"
+msgstr "エージェント待ち"
 
 msgid "djangoStrings.escalated"
-msgstr "ã¨ã¹ã«ã¬ã¼ã·ã§ã³æ¸ã¿"
+msgstr "エスカレーション済み"
 
 msgid "djangoStrings.resolved"
-msgstr "è§£æ±ºæ¸ã¿"
+msgstr "解決済み"
 
 msgid "djangoStrings.closed"
-msgstr "ã¯ã­ã¼ãº"
+msgstr "クローズ"
 
 msgid "djangoStrings.reopened"
-msgstr "åé"
+msgstr "再開"
 
 msgid "djangoStrings.low"
-msgstr "ä½"
+msgstr "低"
 
 msgid "djangoStrings.medium"
-msgstr "ä¸­"
+msgstr "中"
 
 msgid "djangoStrings.high"
-msgstr "é«"
+msgstr "高"
 
 msgid "djangoStrings.urgent"
-msgstr "ç·æ¥"
+msgstr "緊急"
 
 msgid "djangoStrings.critical"
-msgstr "éå¤§"
+msgstr "重大"
 
 msgid "djangoStrings.reply"
-msgstr "è¿ä¿¡"
+msgstr "返信"
 
 msgid "djangoStrings.internalNote"
-msgstr "åé¨ã¡ã¢"
+msgstr "内部メモ"
 
 msgid "djangoStrings.system"
-msgstr "ã·ã¹ãã "
+msgstr "システム"
 
 msgid "djangoStrings.created"
-msgstr "ä½æ"
+msgstr "作成"
 
 msgid "djangoStrings.statusChanged"
-msgstr "ã¹ãã¼ã¿ã¹å¤æ´"
+msgstr "ステータス変更"
 
 msgid "djangoStrings.priorityChanged"
-msgstr "åªååº¦å¤æ´"
+msgstr "優先度変更"
 
 msgid "djangoStrings.assigned"
-msgstr "å²ãå½ã¦æ¸ã¿"
+msgstr "割り当て済み"
 
 msgid "djangoStrings.unassigned"
-msgstr "æªå²ãå½ã¦"
+msgstr "未割り当て"
 
 msgid "djangoStrings.replyAdded"
-msgstr "è¿ä¿¡è¿½å "
+msgstr "返信追加"
 
 msgid "djangoStrings.noteAdded"
-msgstr "ã¡ã¢è¿½å "
+msgstr "メモ追加"
 
 msgid "djangoStrings.tagAdded"
-msgstr "ã¿ã°è¿½å "
+msgstr "タグ追加"
 
 msgid "djangoStrings.tagRemoved"
-msgstr "ã¿ã°åé¤"
+msgstr "タグ削除"
 
 msgid "djangoStrings.departmentChanged"
-msgstr "é¨éå¤æ´"
+msgstr "部門変更"
 
 msgid "djangoStrings.slaBreached"
-msgstr "SLAéå"
+msgstr "SLA違反"
 
 msgid "djangoStrings.attachmentAdded"
-msgstr "æ·»ä»ãã¡ã¤ã«è¿½å "
+msgstr "添付ファイル追加"
 
 msgid "djangoStrings.merged"
-msgstr "ãã¼ã¸æ¸ã¿"
+msgstr "マージ済み"
 
 msgid "djangoStrings.slaBreach"
-msgstr "SLAéå"
+msgstr "SLA違反"
 
 msgid "djangoStrings.priorityChange"
-msgstr "åªååº¦å¤æ´"
+msgstr "優先度変更"
 
 msgid "djangoStrings.noResponse"
-msgstr "å¿ç­ãªã"
+msgstr "応答なし"
 
 msgid "djangoStrings.customerReply"
-msgstr "é¡§å®¢è¿ä¿¡"
+msgstr "顧客返信"
 
 msgid "djangoStrings.timeBased"
-msgstr "æéãã¼ã¹"
+msgstr "時間ベース"
 
 msgid "djangoStrings.pending"
-msgstr "ä¿çä¸­"
+msgstr "保留中"
 
 msgid "djangoStrings.processed"
-msgstr "å¦çæ¸ã¿"
+msgstr "処理済み"
 
 msgid "djangoStrings.failed"
-msgstr "å¤±æ"
+msgstr "失敗"
 
 msgid "djangoStrings.spam"
-msgstr "ã¹ãã "
+msgstr "スパム"
 
 msgid "djangoStrings.slaPolicy"
-msgstr "SLAããªã·ã¼"
+msgstr "SLAポリシー"
 
 msgid "djangoStrings.slaPolicies"
-msgstr "SLAããªã·ã¼"
+msgstr "SLAポリシー"
 
 msgid "djangoStrings.ticketActivities"
-msgstr "ãã±ããã¢ã¯ãã£ããã£"
+msgstr "チケットアクティビティ"
 
 msgid "djangoStrings.mapOfPriorityToHoursEGLow24Medium8High4Urgent1Critical05"
 msgstr "Map of priority to hours, e.g. {\\\"low\\\": 24, \\\"medium\\\": 8, \\\"high\\\": 4, \\\"urgent\\\": 1, \\\"critical\\\": 0.5}"
@@ -3975,268 +3975,268 @@ msgid "djangoStrings.ratingFrom1To5"
 msgstr "Rating from 1 to 5"
 
 msgid "djangoStrings.youDoNotHavePermissionToAccessTheAgentDashboard"
-msgstr "ã¨ã¼ã¸ã§ã³ãããã·ã¥ãã¼ãã«ã¢ã¯ã»ã¹ããæ¨©éãããã¾ããã"
+msgstr "エージェントダッシュボードにアクセスする権限がありません。"
 
 msgid "djangoStrings.youDoNotHavePermissionToAccessTheAdminArea"
-msgstr "ç®¡çã¨ãªã¢ã«ã¢ã¯ã»ã¹ããæ¨©éãããã¾ããã"
+msgstr "管理エリアにアクセスする権限がありません。"
 
 msgid "djangoStrings.methodNotAllowed"
-msgstr "ã¡ã½ãããè¨±å¯ããã¦ãã¾ãã"
+msgstr "メソッドが許可されていません"
 
 msgid "djangoStrings.ticketNotFound"
-msgstr "ãã±ãããè¦ã¤ããã¾ãã"
+msgstr "チケットが見つかりません"
 
 msgid "djangoStrings.agentAccessRequired"
-msgstr "ã¨ã¼ã¸ã§ã³ãã¢ã¯ã»ã¹ãå¿è¦ã§ãã"
+msgstr "エージェントアクセスが必要です。"
 
 msgid "djangoStrings.adminAccessRequired"
-msgstr "ç®¡çèã¢ã¯ã»ã¹ãå¿è¦ã§ãã"
+msgstr "管理者アクセスが必要です。"
 
 msgid "djangoStrings.subjectIsRequired"
-msgstr "ä»¶åã¯å¿é ã§ãã"
+msgstr "件名は必須です。"
 
 msgid "djangoStrings.descriptionIsRequired"
-msgstr "èª¬æã¯å¿é ã§ãã"
+msgstr "説明は必須です。"
 
 msgid "djangoStrings.youCannotViewThisTicket"
-msgstr "ãã®ãã±ãããè¡¨ç¤ºã§ãã¾ããã"
+msgstr "このチケットを表示できません。"
 
 msgid "djangoStrings.youCannotReplyToThisTicket"
-msgstr "ãã®ãã±ããã«è¿ä¿¡ã§ãã¾ããã"
+msgstr "このチケットに返信できません。"
 
 msgid "djangoStrings.youCannotCloseThisTicket"
-msgstr "ãã®ãã±ãããã¯ã­ã¼ãºã§ãã¾ããã"
+msgstr "このチケットをクローズできません。"
 
 msgid "djangoStrings.youCannotReopenThisTicket"
-msgstr "ãã®ãã±ãããåéã§ãã¾ããã"
+msgstr "このチケットを再開できません。"
 
 msgid "djangoStrings.youCanOnlyRateResolvedOrClosedTickets"
-msgstr "è§£æ±ºæ¸ã¿ã¾ãã¯ã¯ã­ã¼ãºæ¸ã¿ã®ãã±ããã®ã¿è©ä¾¡ã§ãã¾ãã"
+msgstr "解決済みまたはクローズ済みのチケットのみ評価できます。"
 
 msgid "djangoStrings.thisTicketHasAlreadyBeenRated"
-msgstr "ãã®ãã±ããã¯æ¢ã«è©ä¾¡ããã¦ãã¾ãã"
+msgstr "このチケットは既に評価されています。"
 
 msgid "djangoStrings.ratingMustBeBetween1And5"
-msgstr "è©ä¾¡ã¯1ãã5ã®éã§ããå¿è¦ãããã¾ãã"
+msgstr "評価は1から5の間である必要があります。"
 
 msgid "djangoStrings.invalidRatingValue"
-msgstr "ç¡å¹ãªè©ä¾¡å¤ã§ãã"
+msgstr "無効な評価値です。"
 
 msgid "djangoStrings.youCannotUpdateThisTicket"
-msgstr "ãã®ãã±ãããæ´æ°ã§ãã¾ããã"
+msgstr "このチケットを更新できません。"
 
 msgid "djangoStrings.agentNotFound"
-msgstr "ã¨ã¼ã¸ã§ã³ããè¦ã¤ããã¾ãã"
+msgstr "エージェントが見つかりません"
 
 msgid "djangoStrings.invalidStatus"
-msgstr "ç¡å¹ãªã¹ãã¼ã¿ã¹ã§ãã"
+msgstr "無効なステータスです。"
 
 msgid "djangoStrings.invalidPriority"
-msgstr "ç¡å¹ãªåªååº¦ã§ãã"
+msgstr "無効な優先度です。"
 
 msgid "djangoStrings.onlyInternalNotesCanBePinned"
-msgstr "åé¨ã¡ã¢ã®ã¿ãã³çãã§ãã¾ãã"
+msgstr "内部メモのみピン留めできます。"
 
 msgid "djangoStrings.macroNotFound"
-msgstr "ãã¯ã­ãè¦ã¤ããã¾ãã"
+msgstr "マクロが見つかりません"
 
 msgid "djangoStrings.replyNotFound"
-msgstr "è¿ä¿¡ãè¦ã¤ããã¾ãã"
+msgstr "返信が見つかりません"
 
 msgid "djangoStrings.guestTicketsAreNotEnabled"
-msgstr "ã²ã¹ããã±ããã¯æå¹ã«ãªã£ã¦ãã¾ããã"
+msgstr "ゲストチケットは有効になっていません。"
 
 msgid "djangoStrings.nameIsRequired"
-msgstr "ååã¯å¿é ã§ãã"
+msgstr "名前は必須です。"
 
 msgid "djangoStrings.emailIsRequired"
-msgstr "ã¡ã¼ã«ã¢ãã¬ã¹ã¯å¿é ã§ãã"
+msgstr "メールアドレスは必須です。"
 
 msgid "djangoStrings.ticketNotFoundee570b"
-msgstr "ãã±ãããè¦ã¤ããã¾ããã"
+msgstr "チケットが見つかりません。"
 
 msgid "djangoStrings.thisTicketIsClosed"
-msgstr "ãã®ãã±ããã¯ã¯ã­ã¼ãºããã¦ãã¾ãã"
+msgstr "このチケットはクローズされています。"
 
 msgid "djangoStrings.departmentNotFound"
-msgstr "é¨éãè¦ã¤ããã¾ãã"
+msgstr "部門が見つかりません"
 
 msgid "djangoStrings.slaPolicyNotFound"
-msgstr "SLAããªã·ã¼ãè¦ã¤ããã¾ãã"
+msgstr "SLAポリシーが見つかりません"
 
 msgid "djangoStrings.escalationRuleNotFound"
-msgstr "ã¨ã¹ã«ã¬ã¼ã·ã§ã³ã«ã¼ã«ãè¦ã¤ããã¾ãã"
+msgstr "エスカレーションルールが見つかりません"
 
 msgid "djangoStrings.tagNotFound"
-msgstr "ã¿ã°ãè¦ã¤ããã¾ãã"
+msgstr "タグが見つかりません"
 
 msgid "djangoStrings.cannedResponseNotFound"
-msgstr "å®åå¿ç­ãè¦ã¤ããã¾ãã"
+msgstr "定型応答が見つかりません"
 
 msgid "djangoStrings.titleIsRequired"
-msgstr "ã¿ã¤ãã«ã¯å¿é ã§ãã"
+msgstr "タイトルは必須です。"
 
 msgid "djangoStrings.inboundEmailProcessingIsDisabled"
-msgstr "åä¿¡ã¡ã¼ã«å¦çã¯ç¡å¹ã§ãã"
+msgstr "受信メール処理は無効です。"
 
 msgid "djangoStrings.requestVerificationFailed"
-msgstr "ãªã¯ã¨ã¹ãæ¤è¨¼ã«å¤±æãã¾ããã"
+msgstr "リクエスト検証に失敗しました。"
 
 msgid "djangoStrings.newTicketPercentSubjectS"
-msgstr "æ°è¦ãã±ãã: {subject}"
+msgstr "新規チケット: {subject}"
 
 msgid "djangoStrings.newReplyOnPercentSubjectS"
-msgstr "æ°ããè¿ä¿¡: {subject}"
+msgstr "新しい返信: {subject}"
 
 msgid "djangoStrings.customerReplyOnPercentSubjectS"
-msgstr "é¡§å®¢ããã®è¿ä¿¡: {subject}"
+msgstr "顧客からの返信: {subject}"
 
 msgid "djangoStrings.ticketAssignedToYouPercentSubjectS"
-msgstr "ãã±ãããå²ãå½ã¦ããã¾ãã: {subject}"
+msgstr "チケットが割り当てられました: {subject}"
 
 msgid "djangoStrings.statusUpdatedPercentSubjectS"
-msgstr "ã¹ãã¼ã¿ã¹æ´æ°: {subject}"
+msgstr "ステータス更新: {subject}"
 
 msgid "djangoStrings.percentBreachTypeSPercentSubjectS"
 msgstr "{breach_type}: {subject}"
 
 msgid "djangoStrings.checkAllOpenTicketsForSlaBreachesAndSendWarnings"
-msgstr "å¨ã¦ã®ãªã¼ãã³ãã±ããã®SLAéåãç¢ºèªãè­¦åãéä¿¡ãã¾ãã"
+msgstr "全てのオープンチケットのSLA違反を確認し警告を送信します。"
 
 msgid "djangoStrings.minutesBeforeSlaDeadlineToTriggerWarningDefault30"
-msgstr "SLAæéåã®è­¦åããªã¬ã¼åæ°ï¼ããã©ã«ã: 30ï¼"
+msgstr "SLA期限前の警告トリガー分数（デフォルト: 30）"
 
 msgid "djangoStrings.checkingSlaDeadlinesForAllOpenTickets"
-msgstr "å¨ãªã¼ãã³ãã±ããã®SLAæéãç¢ºèªä¸­..."
+msgstr "全オープンチケットのSLA期限を確認中..."
 
 msgid "djangoStrings.slaCheckCompletePercentBreachedDBreachesDetectedPercentWarnedDWarningsSent"
-msgstr "SLAç¢ºèªå®äº: %(breached)dä»¶ã®éåæ¤åºã%(warned)dä»¶ã®è­¦åéä¿¡ã"
+msgstr "SLA確認完了: %(breached)d件の違反検出、%(warned)d件の警告送信。"
 
 msgid "djangoStrings.autoCloseTicketsThatHaveBeenResolvedForAConfigurableNumberOfDays"
-msgstr "è¨­å®å¯è½ãªæ¥æ°ã§è§£æ±ºæ¸ã¿ãã±ãããèªåã¯ã­ã¼ãºãã¾ãã"
+msgstr "設定可能な日数で解決済みチケットを自動クローズします。"
 
 msgid "djangoStrings.daysAfterResolutionToAutoCloseOverridesSetting"
-msgstr "èªåã¯ã­ã¼ãºã¾ã§ã®è§£æ±ºå¾æ¥æ°"
+msgstr "自動クローズまでの解決後日数"
 
 msgid "djangoStrings.showWhatWouldBeClosedWithoutMakingChanges"
-msgstr "å¤æ´ããã«ã¯ã­ã¼ãºããããã®ãè¡¨ç¤º"
+msgstr "変更せずにクローズされるものを表示"
 
 msgid "djangoStrings.dryRunWouldClosePercentCountDTicketsResolvedMoreThanPercentDaysDDaysAgo"
-msgstr "[ãã¹ã] %(days)dæ¥ä»¥ä¸åã«è§£æ±ºããã%(count)dä»¶ã®ãã±ãããã¯ã­ã¼ãºããã¾ãã"
+msgstr "[テスト] %(days)d日以上前に解決された%(count)d件のチケットがクローズされます。"
 
 msgid "djangoStrings.noResolvedTicketsToAutoClose"
-msgstr "èªåã¯ã­ã¼ãºããè§£æ±ºæ¸ã¿ãã±ããã¯ããã¾ããã"
+msgstr "自動クローズする解決済みチケットはありません。"
 
 msgid "djangoStrings.autoClosedPercentCountDTicketsThatWereResolvedMoreThanPercentDaysDDaysAgo"
-msgstr "%(days)dæ¥ä»¥ä¸åã«è§£æ±ºããã%(count)dä»¶ã®ãã±ãããèªåã¯ã­ã¼ãºãã¾ããã"
+msgstr "%(days)d日以上前に解決された%(count)d件のチケットを自動クローズしました。"
 
 msgid "djangoStrings.evaluateAllActiveEscalationRulesAgainstOpenTickets"
-msgstr "å¨ã¦ã®ã¢ã¯ãã£ããªã¨ã¹ã«ã¬ã¼ã·ã§ã³ã«ã¼ã«ãè©ä¾¡ãã¾ãã"
+msgstr "全てのアクティブなエスカレーションルールを評価します。"
 
 msgid "djangoStrings.evaluatingEscalationRules"
-msgstr "ã¨ã¹ã«ã¬ã¼ã·ã§ã³ã«ã¼ã«ãè©ä¾¡ä¸­..."
+msgstr "エスカレーションルールを評価中..."
 
 msgid "djangoStrings.escalationEvaluationCompletePercentCountDActionsTaken"
-msgstr "ã¨ã¹ã«ã¬ã¼ã·ã§ã³è©ä¾¡å®äº: %(count)dä»¶ã®ã¢ã¯ã·ã§ã³å®è¡ã"
+msgstr "エスカレーション評価完了: %(count)d件のアクション実行。"
 
 msgid "djangoStrings.newSupportTicketCreated"
-msgstr "æ°è¦ãµãã¼ããã±ããä½æ"
+msgstr "新規サポートチケット作成"
 
 msgid "djangoStrings.yourSupportTicketHasBeenCreatedSuccessfully"
-msgstr "ãµãã¼ããã±ãããæ­£å¸¸ã«ä½æããã¾ããã"
+msgstr "サポートチケットが正常に作成されました。"
 
 msgid "djangoStrings.reference"
-msgstr "åç§:"
+msgstr "参照:"
 
 msgid "djangoStrings.subject"
-msgstr "ä»¶å:"
+msgstr "件名:"
 
 msgid "djangoStrings.priority"
-msgstr "åªååº¦:"
+msgstr "優先度:"
 
 msgid "djangoStrings.status"
-msgstr "ã¹ãã¼ã¿ã¹:"
+msgstr "ステータス:"
 
 msgid "djangoStrings.description"
-msgstr "èª¬æ:"
+msgstr "説明:"
 
 msgid "djangoStrings.ourTeamWillReviewYourTicketShortlyYouWillReceiveUpdatesAsYourTicketProgresses"
-msgstr "ãã¼ã ãéããªããã±ãããç¢ºèªãã¾ãã"
+msgstr "チームが間もなくチケットを確認します。"
 
 msgid "djangoStrings.thisIsAnAutomatedMessageFromTheSupportSystemPleaseDoNotReplyDirectlyToThisEmail"
-msgstr "ããã¯ãµãã¼ãã·ã¹ãã ããã®èªåã¡ãã»ã¼ã¸ã§ããç´æ¥è¿ä¿¡ããªãã§ãã ããã"
+msgstr "これはサポートシステムからの自動メッセージです。直接返信しないでください。"
 
 msgid "djangoStrings.newReplyOnTicket"
-msgstr "ãã±ããã¸ã®æ°ããè¿ä¿¡"
+msgstr "チケットへの新しい返信"
 
 msgid "djangoStrings.aNewReplyHasBeenAdded"
-msgstr "æ°ããè¿ä¿¡ãè¿½å ããã¾ãã:"
+msgstr "新しい返信が追加されました:"
 
 msgid "djangoStrings.logInToYourAccountToViewTheFullConversationAndRespond"
-msgstr "ã¢ã«ã¦ã³ãã«ã­ã°ã¤ã³ãã¦ä¼è©±ã®å¨æãç¢ºèªãè¿ä¿¡ãã¦ãã ããã"
+msgstr "アカウントにログインして会話の全文を確認し返信してください。"
 
 msgid "djangoStrings.ticketAssignedToYou"
-msgstr "ãã±ãããå²ãå½ã¦ããã¾ãã"
+msgstr "チケットが割り当てられました"
 
 msgid "djangoStrings.aSupportTicketHasBeenAssignedToYou"
-msgstr "ãµãã¼ããã±ãããããªãã«å²ãå½ã¦ããã¾ããã"
+msgstr "サポートチケットがあなたに割り当てられました。"
 
 msgid "djangoStrings.department"
-msgstr "é¨é:"
+msgstr "部門:"
 
 msgid "djangoStrings.pleaseReviewAndRespondToThisTicketAtYourEarliestConvenience"
-msgstr "ã§ããã ãæ©ããã®ãã±ãããç¢ºèªãè¿ä¿¡ãã¦ãã ããã"
+msgstr "できるだけ早くこのチケットを確認し返信してください。"
 
 msgid "djangoStrings.thisIsAnAutomatedMessageFromTheSupportSystem"
-msgstr "ããã¯ãµãã¼ãã·ã¹ãã ããã®èªåã¡ãã»ã¼ã¸ã§ãã"
+msgstr "これはサポートシステムからの自動メッセージです。"
 
 msgid "djangoStrings.ticketStatusUpdated"
-msgstr "ãã±ããã¹ãã¼ã¿ã¹æ´æ°"
+msgstr "チケットステータス更新"
 
 msgid "djangoStrings.logInToYourAccountToViewTheFullDetailsOfYourTicket"
-msgstr "ã¢ã«ã¦ã³ãã«ã­ã°ã¤ã³ãã¦ãã±ããã®è©³ç´°ãç¢ºèªãã¦ãã ããã"
+msgstr "アカウントにログインしてチケットの詳細を確認してください。"
 
 msgid "djangoStrings.slaBreachAlert"
-msgstr "SLAéåã¢ã©ã¼ã"
+msgstr "SLA違反アラート"
 
 msgid "djangoStrings.breachType"
-msgstr "éåã¿ã¤ã:"
+msgstr "違反タイプ:"
 
 msgid "djangoStrings.assignedTo"
-msgstr "æå½è:"
+msgstr "担当者:"
 
 msgid "djangoStrings.immediateActionIsRequired"
-msgstr "å³åº§ã®å¯¾å¿ãå¿è¦ã§ãã"
+msgstr "即座の対応が必要です。"
 
 msgid "djangoStrings.pleaseReviewThisTicketAndTakeAppropriateAction"
-msgstr "ãã®ãã±ãããç¢ºèªãé©åãªå¯¾å¿ããã¦ãã ããã"
+msgstr "このチケットを確認し適切な対応をしてください。"
 
 msgid "djangoStrings.thisIsAnAutomatedSlaMonitoringAlertFromTheSupportSystem"
-msgstr "èªåSLAç£è¦ã¢ã©ã¼ãã§ãã"
+msgstr "自動SLA監視アラートです。"
 
 msgid "djangoStrings.ticketEscalated"
-msgstr "ãã±ããã¨ã¹ã«ã¬ã¼ã·ã§ã³"
+msgstr "チケットエスカレーション"
 
 msgid "djangoStrings.reason"
-msgstr "çç±:"
+msgstr "理由:"
 
 msgid "djangoStrings.thisTicketRequiresImmediateAttentionPleaseReviewAndTakeAction"
-msgstr "ãã®ãã±ããã¯å³åº§ã®å¯¾å¿ãå¿è¦ã§ãã"
+msgstr "このチケットは即座の対応が必要です。"
 
 msgid "djangoStrings.thisIsAnAutomatedEscalationAlertFromTheSupportSystem"
-msgstr "èªåã¨ã¹ã«ã¬ã¼ã·ã§ã³ã¢ã©ã¼ãã§ãã"
+msgstr "自動エスカレーションアラートです。"
 
 msgid "djangoStrings.ticketResolved"
-msgstr "ãã±ããè§£æ±ºæ¸ã¿"
+msgstr "チケット解決済み"
 
 msgid "djangoStrings.ifYouBelieveThisIssueIsNotFullyResolvedYouCanReopenTheTicketByLoggingIntoYourAccount"
-msgstr "åé¡ãå®å¨ã«è§£æ±ºããã¦ããªãå ´åã¯ã¢ã«ã¦ã³ãã«ã­ã°ã¤ã³ãã¦ãã±ãããåéã§ãã¾ãã"
+msgstr "問題が完全に解決されていない場合はアカウントにログインしてチケットを再開できます。"
 
 msgid "djangoStrings.thankYouForReachingOutToUsWeHopeWeWereAbleToHelp"
-msgstr "ãåãåãããããã¨ããããã¾ãï¼"
+msgstr "お問い合わせありがとうございます！"
 
 msgid "djangoStrings.escalatedSupport"
-msgstr "Escalatedãµãã¼ã"
+msgstr "Escalatedサポート"
 
 msgid "wordpressStrings.percent1SOfPercent2S"
 msgstr "{arg1} of {arg2}"
@@ -4440,7 +4440,7 @@ msgid "wordpressStrings.assignToAgent"
 msgstr "Assign to Agent"
 
 msgid "wordpressStrings.assigned"
-msgstr "å²ãå½ã¦æ¸ã¿"
+msgstr "割り当て済み"
 
 msgid "wordpressStrings.assignedUnassigned"
 msgstr "Assigned / Unassigned"
@@ -4551,7 +4551,7 @@ msgid "wordpressStrings.closeTicket"
 msgstr "Close Ticket"
 
 msgid "wordpressStrings.closed"
-msgstr "ã¯ã­ã¼ãº"
+msgstr "クローズ"
 
 msgid "wordpressStrings.closede23070"
 msgstr "Closed:"
@@ -4605,7 +4605,7 @@ msgid "wordpressStrings.created0c78da"
 msgstr "Created:"
 
 msgid "wordpressStrings.critical"
-msgstr "éå¤§"
+msgstr "重大"
 
 msgid "wordpressStrings.dark"
 msgstr "Dark"
@@ -4710,7 +4710,7 @@ msgid "wordpressStrings.enterConditionsAsAJsonArrayEachConditionShouldHaveFieldO
 msgstr "Enter conditions as a JSON array. Each condition should have \\\"field\\\", \\\"operator\\\", and \\\"value\\\" keys."
 
 msgid "wordpressStrings.escalated"
-msgstr "ã¨ã¹ã«ã¬ã¼ã·ã§ã³æ¸ã¿"
+msgstr "エスカレーション済み"
 
 msgid "wordpressStrings.escalatedSettings"
 msgstr "Escalated Settings"
@@ -4818,7 +4818,7 @@ msgid "wordpressStrings.guestTicketsAreNotAvailable"
 msgstr "Guest tickets are not available."
 
 msgid "wordpressStrings.high"
-msgstr "é«"
+msgstr "高"
 
 msgid "wordpressStrings.hoursSinceAssigned"
 msgstr "Hours Since Assigned"
@@ -4845,7 +4845,7 @@ msgid "wordpressStrings.ifUncheckedOnlyYouCanUseThisMacro"
 msgstr "If unchecked, only you can use this macro."
 
 msgid "wordpressStrings.inProgress"
-msgstr "å¯¾å¿ä¸­"
+msgstr "対応中"
 
 msgid "wordpressStrings.inboundEmail"
 msgstr "Inbound Email"
@@ -4905,7 +4905,7 @@ msgid "wordpressStrings.light"
 msgstr "Light"
 
 msgid "wordpressStrings.low"
-msgstr "ä½"
+msgstr "低"
 
 msgid "wordpressStrings.lowerNumbersExecuteFirst"
 msgstr "Lower numbers execute first."
@@ -4944,7 +4944,7 @@ msgid "wordpressStrings.maximumFileSizeForAttachmentsInKilobytes1024010Mb"
 msgstr "Maximum file size for attachments in kilobytes (10240 = 10 MB)."
 
 msgid "wordpressStrings.medium"
-msgstr "ä¸­"
+msgstr "中"
 
 msgid "wordpressStrings.myTickets"
 msgstr "My Tickets"
@@ -5031,7 +5031,7 @@ msgid "wordpressStrings.numberOfDaysAfterWhichResolvedTicketsAreAutomaticallyClo
 msgstr "Number of days after which resolved tickets are automatically closed."
 
 msgid "wordpressStrings.open"
-msgstr "ãªã¼ãã³"
+msgstr "オープン"
 
 msgid "wordpressStrings.openTickets"
 msgstr "Open Tickets"
@@ -5136,7 +5136,7 @@ msgid "wordpressStrings.referencePercentS"
 msgstr "Reference: {value}"
 
 msgid "wordpressStrings.reopened"
-msgstr "åé"
+msgstr "再開"
 
 msgid "wordpressStrings.replied"
 msgstr "Replied"
@@ -5172,7 +5172,7 @@ msgid "wordpressStrings.resolutionSlaBreached"
 msgstr "Resolution SLA breached"
 
 msgid "wordpressStrings.resolved"
-msgstr "è§£æ±ºæ¸ã¿"
+msgstr "解決済み"
 
 msgid "wordpressStrings.resolved5a8b9c"
 msgstr "Resolved:"
@@ -5427,7 +5427,7 @@ msgid "wordpressStrings.urlToSendWebhookNotificationsForTicketEvents"
 msgstr "URL to send webhook notifications for ticket events."
 
 msgid "wordpressStrings.unassignede57016"
-msgstr "æªå²ãå½ã¦"
+msgstr "未割り当て"
 
 msgid "wordpressStrings.unauthorized"
 msgstr "Unauthorized."
@@ -5469,7 +5469,7 @@ msgid "wordpressStrings.updated"
 msgstr "Updated:"
 
 msgid "wordpressStrings.urgent"
-msgstr "ç·æ¥"
+msgstr "緊急"
 
 msgid "wordpressStrings.user"
 msgstr "User"
@@ -5493,10 +5493,10 @@ msgid "wordpressStrings.visibility"
 msgstr "Visibility"
 
 msgid "wordpressStrings.waitingOnAgent"
-msgstr "ã¨ã¼ã¸ã§ã³ãå¾ã¡"
+msgstr "エージェント待ち"
 
 msgid "wordpressStrings.waitingOnCustomer"
-msgstr "é¡§å®¢å¾ã¡"
+msgstr "顧客待ち"
 
 msgid "wordpressStrings.webhookSecret"
 msgstr "Webhook Secret"

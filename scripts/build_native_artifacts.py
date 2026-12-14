@@ -113,8 +113,9 @@ def write_nested_yaml(data: Dict[str, object], indent: int, out: list) -> None:
     """Write nested dict as YAML. `data` may have str leaves."""
     pad = "  " * indent
     for key, value in data.items():
-        # YAML key: bare if it's a simple identifier, else quote.
-        if key.replace("_", "").replace("-", "").isalnum():
+        # Psych interprets plain yes/no and on/off keys as booleans.
+        reserved = {"yes", "no", "true", "false", "on", "off", "null"}
+        if key.isidentifier() and key.lower() not in reserved:
             yaml_key = key
         else:
             yaml_key = yaml_quote(key)

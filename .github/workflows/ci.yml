@@ -17,6 +17,11 @@ jobs:
           python-version: "3.12"
       - name: Validate locale parity
         run: python scripts/validate_locales.py
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+      - name: Check the Rails YAML against each source catalogue
+        run: ruby tests/rails_locales.rb
       - name: Sync package copies
         shell: pwsh
         run: ./scripts/sync.ps1

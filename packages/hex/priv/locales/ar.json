@@ -1091,47 +1091,47 @@
     "descriptionRequired": "الوصف مطلوب."
   },
   "djangoStrings": {
-    "open": "ÙÙØªÙØ­",
-    "inProgress": "ÙÙØ¯ Ø§ÙØªÙÙÙØ°",
-    "waitingOnCustomer": "Ø¨Ø§ÙØªØ¸Ø§Ø± Ø§ÙØ¹ÙÙÙ",
-    "waitingOnAgent": "Ø¨Ø§ÙØªØ¸Ø§Ø± Ø§ÙÙÙÙÙ",
-    "escalated": "ÙÙØµØ¹ÙÙØ¯",
-    "resolved": "ØªÙ Ø§ÙØ­Ù",
-    "closed": "ÙØºÙÙ",
-    "reopened": "Ø£ÙØ¹ÙØ¯ ÙØªØ­Ù",
-    "low": "ÙÙØ®ÙØ¶",
-    "medium": "ÙØªÙØ³Ø·",
-    "high": "ÙØ±ØªÙØ¹",
-    "urgent": "Ø¹Ø§Ø¬Ù",
-    "critical": "Ø­Ø±Ø¬",
-    "reply": "Ø±Ø¯",
-    "internalNote": "ÙÙØ§Ø­Ø¸Ø© Ø¯Ø§Ø®ÙÙØ©",
-    "system": "Ø§ÙÙØ¸Ø§Ù",
-    "created": "ØªÙ Ø§ÙØ¥ÙØ´Ø§Ø¡",
-    "statusChanged": "ØªÙ ØªØºÙÙØ± Ø§ÙØ­Ø§ÙØ©",
-    "priorityChanged": "ØªÙ ØªØºÙÙØ± Ø§ÙØ£ÙÙÙÙØ©",
-    "assigned": "ØªÙ Ø§ÙØªØ¹ÙÙÙ",
-    "unassigned": "ØºÙØ± ÙØ¹ÙÙÙÙ",
-    "replyAdded": "ØªÙØª Ø¥Ø¶Ø§ÙØ© Ø±Ø¯",
-    "noteAdded": "ØªÙØª Ø¥Ø¶Ø§ÙØ© ÙÙØ§Ø­Ø¸Ø©",
-    "tagAdded": "ØªÙØª Ø¥Ø¶Ø§ÙØ© ÙØ³Ù",
-    "tagRemoved": "ØªÙØª Ø¥Ø²Ø§ÙØ© ÙØ³Ù",
-    "departmentChanged": "ØªÙ ØªØºÙÙØ± Ø§ÙÙØ³Ù",
-    "slaBreached": "ØªÙ Ø§ÙØªÙØ§Ù SLA",
-    "attachmentAdded": "ØªÙØª Ø¥Ø¶Ø§ÙØ© ÙØ±ÙÙ",
-    "merged": "ØªÙ Ø§ÙØ¯ÙØ¬",
-    "slaBreach": "Ø§ÙØªÙØ§Ù SLA",
-    "priorityChange": "ØªØºÙÙØ± Ø§ÙØ£ÙÙÙÙØ©",
-    "noResponse": "ÙØ§ Ø§Ø³ØªØ¬Ø§Ø¨Ø©",
-    "customerReply": "Ø±Ø¯ Ø§ÙØ¹ÙÙÙ",
-    "timeBased": "ÙØ¨ÙÙ Ø¹ÙÙ Ø§ÙÙÙØª",
-    "pending": "ÙÙØ¯ Ø§ÙØ§ÙØªØ¸Ø§Ø±",
-    "processed": "ØªÙØª Ø§ÙÙØ¹Ø§ÙØ¬Ø©",
-    "failed": "ÙØ´Ù",
-    "spam": "Ø¨Ø±ÙØ¯ ÙØ²Ø¹Ø¬",
-    "slaPolicy": "Ø³ÙØ§Ø³Ø© SLA",
-    "slaPolicies": "Ø³ÙØ§Ø³Ø§Øª SLA",
-    "ticketActivities": "Ø£ÙØ´Ø·Ø© Ø§ÙØªØ°Ø§ÙØ±",
+    "open": "مفتوح",
+    "inProgress": "قيد التنفيذ",
+    "waitingOnCustomer": "بانتظار العميل",
+    "waitingOnAgent": "بانتظار الوكيل",
+    "escalated": "مُصعَّد",
+    "resolved": "تم الحل",
+    "closed": "مغلق",
+    "reopened": "أُعيد فتحه",
+    "low": "منخفض",
+    "medium": "متوسط",
+    "high": "مرتفع",
+    "urgent": "عاجل",
+    "critical": "حرج",
+    "reply": "رد",
+    "internalNote": "ملاحظة داخلية",
+    "system": "النظام",
+    "created": "تم الإنشاء",
+    "statusChanged": "تم تغيير الحالة",
+    "priorityChanged": "تم تغيير الأولوية",
+    "assigned": "تم التعيين",
+    "unassigned": "غير معيَّن",
+    "replyAdded": "تمت إضافة رد",
+    "noteAdded": "تمت إضافة ملاحظة",
+    "tagAdded": "تمت إضافة وسم",
+    "tagRemoved": "تمت إزالة وسم",
+    "departmentChanged": "تم تغيير القسم",
+    "slaBreached": "تم انتهاك SLA",
+    "attachmentAdded": "تمت إضافة مرفق",
+    "merged": "تم الدمج",
+    "slaBreach": "انتهاك SLA",
+    "priorityChange": "تغيير الأولوية",
+    "noResponse": "لا استجابة",
+    "customerReply": "رد العميل",
+    "timeBased": "مبني على الوقت",
+    "pending": "قيد الانتظار",
+    "processed": "تمت المعالجة",
+    "failed": "فشل",
+    "spam": "بريد مزعج",
+    "slaPolicy": "سياسة SLA",
+    "slaPolicies": "سياسات SLA",
+    "ticketActivities": "أنشطة التذاكر",
     "mapOfPriorityToHoursEGLow24Medium8High4Urgent1Critical05": "Map of priority to hours, e.g. {\\\"low\\\": 24, \\\"medium\\\": 8, \\\"high\\\": 4, \\\"urgent\\\": 1, \\\"critical\\\": 0.5}",
     "mapOfPriorityToHoursEGLow72Medium24High8Urgent4Critical2": "Map of priority to hours, e.g. {\\\"low\\\": 72, \\\"medium\\\": 24, \\\"high\\\": 8, \\\"urgent\\\": 4, \\\"critical\\\": 2}",
     "uniqueTokenForGuestTicketAccess": "Unique token for guest ticket access",
@@ -1140,94 +1140,94 @@
     "fileSizeInBytes": "File size in bytes",
     "jsonArrayOfActionsEGTypeSetStatusValueOpen": "JSON array of actions, e.g. [{\\\"type\\\": \\\"set_status\\\", \\\"value\\\": \\\"open\\\"}]",
     "ratingFrom1To5": "Rating from 1 to 5",
-    "youDoNotHavePermissionToAccessTheAgentDashboard": "ÙÙØ³ ÙØ¯ÙÙ Ø¥Ø°Ù ÙÙÙØµÙÙ Ø¥ÙÙ ÙÙØ­Ø© Ø§ÙÙÙÙÙ.",
-    "youDoNotHavePermissionToAccessTheAdminArea": "ÙÙØ³ ÙØ¯ÙÙ Ø¥Ø°Ù ÙÙÙØµÙÙ Ø¥ÙÙ ÙÙØ·ÙØ© Ø§ÙØ¥Ø¯Ø§Ø±Ø©.",
-    "methodNotAllowed": "Ø§ÙØ·Ø±ÙÙØ© ØºÙØ± ÙØ³ÙÙØ­Ø©",
-    "ticketNotFound": "Ø§ÙØªØ°ÙØ±Ø© ØºÙØ± ÙÙØ¬ÙØ¯Ø©",
-    "agentAccessRequired": "ÙØªØ·ÙØ¨ ØµÙØ§Ø­ÙØ© ÙÙÙÙ.",
-    "adminAccessRequired": "ÙØªØ·ÙØ¨ ØµÙØ§Ø­ÙØ© ÙØ³Ø¤ÙÙ.",
-    "subjectIsRequired": "Ø§ÙÙÙØ¶ÙØ¹ ÙØ·ÙÙØ¨.",
-    "descriptionIsRequired": "Ø§ÙÙØµÙ ÙØ·ÙÙØ¨.",
-    "youCannotViewThisTicket": "ÙØ§ ÙÙÙÙÙ Ø¹Ø±Ø¶ ÙØ°Ù Ø§ÙØªØ°ÙØ±Ø©.",
-    "youCannotReplyToThisTicket": "ÙØ§ ÙÙÙÙÙ Ø§ÙØ±Ø¯ Ø¹ÙÙ ÙØ°Ù Ø§ÙØªØ°ÙØ±Ø©.",
-    "youCannotCloseThisTicket": "ÙØ§ ÙÙÙÙÙ Ø¥ØºÙØ§Ù ÙØ°Ù Ø§ÙØªØ°ÙØ±Ø©.",
-    "youCannotReopenThisTicket": "ÙØ§ ÙÙÙÙÙ Ø¥Ø¹Ø§Ø¯Ø© ÙØªØ­ ÙØ°Ù Ø§ÙØªØ°ÙØ±Ø©.",
-    "youCanOnlyRateResolvedOrClosedTickets": "ÙÙÙÙÙ ØªÙÙÙÙ Ø§ÙØªØ°Ø§ÙØ± Ø§ÙÙØ­ÙÙÙØ© Ø£Ù Ø§ÙÙØºÙÙØ© ÙÙØ·.",
-    "thisTicketHasAlreadyBeenRated": "ØªÙ ØªÙÙÙÙ ÙØ°Ù Ø§ÙØªØ°ÙØ±Ø© Ø¨Ø§ÙÙØ¹Ù.",
-    "ratingMustBeBetween1And5": "ÙØ¬Ø¨ Ø£Ù ÙÙÙÙ Ø§ÙØªÙÙÙÙ Ø¨ÙÙ 1 Ù 5.",
-    "invalidRatingValue": "ÙÙÙØ© ØªÙÙÙÙ ØºÙØ± ØµØ§ÙØ­Ø©.",
-    "youCannotUpdateThisTicket": "ÙØ§ ÙÙÙÙÙ ØªØ­Ø¯ÙØ« ÙØ°Ù Ø§ÙØªØ°ÙØ±Ø©.",
-    "agentNotFound": "Ø§ÙÙÙÙÙ ØºÙØ± ÙÙØ¬ÙØ¯",
-    "invalidStatus": "Ø­Ø§ÙØ© ØºÙØ± ØµØ§ÙØ­Ø©.",
-    "invalidPriority": "Ø£ÙÙÙÙØ© ØºÙØ± ØµØ§ÙØ­Ø©.",
-    "onlyInternalNotesCanBePinned": "ÙÙÙÙ ØªØ«Ø¨ÙØª Ø§ÙÙÙØ§Ø­Ø¸Ø§Øª Ø§ÙØ¯Ø§Ø®ÙÙØ© ÙÙØ·.",
-    "macroNotFound": "Ø§ÙÙØ§ÙØ±Ù ØºÙØ± ÙÙØ¬ÙØ¯",
-    "replyNotFound": "Ø§ÙØ±Ø¯ ØºÙØ± ÙÙØ¬ÙØ¯",
-    "guestTicketsAreNotEnabled": "ØªØ°Ø§ÙØ± Ø§ÙØ¶ÙÙÙ ØºÙØ± ÙÙØ¹ÙÙØ©.",
-    "nameIsRequired": "Ø§ÙØ§Ø³Ù ÙØ·ÙÙØ¨.",
-    "emailIsRequired": "Ø§ÙØ¨Ø±ÙØ¯ Ø§ÙØ¥ÙÙØªØ±ÙÙÙ ÙØ·ÙÙØ¨.",
-    "ticketNotFoundee570b": "Ø§ÙØªØ°ÙØ±Ø© ØºÙØ± ÙÙØ¬ÙØ¯Ø©.",
-    "thisTicketIsClosed": "ÙØ°Ù Ø§ÙØªØ°ÙØ±Ø© ÙØºÙÙØ©.",
-    "departmentNotFound": "Ø§ÙÙØ³Ù ØºÙØ± ÙÙØ¬ÙØ¯",
-    "slaPolicyNotFound": "Ø³ÙØ§Ø³Ø© SLA ØºÙØ± ÙÙØ¬ÙØ¯Ø©",
-    "escalationRuleNotFound": "ÙØ§Ø¹Ø¯Ø© Ø§ÙØªØµØ¹ÙØ¯ ØºÙØ± ÙÙØ¬ÙØ¯Ø©",
-    "tagNotFound": "Ø§ÙÙØ³Ù ØºÙØ± ÙÙØ¬ÙØ¯",
-    "cannedResponseNotFound": "Ø§ÙØ±Ø¯ Ø§ÙØ¬Ø§ÙØ² ØºÙØ± ÙÙØ¬ÙØ¯",
-    "titleIsRequired": "Ø§ÙØ¹ÙÙØ§Ù ÙØ·ÙÙØ¨.",
-    "inboundEmailProcessingIsDisabled": "ÙØ¹Ø§ÙØ¬Ø© Ø§ÙØ¨Ø±ÙØ¯ Ø§ÙÙØ§Ø±Ø¯ ÙØ¹Ø·ÙØ©.",
-    "requestVerificationFailed": "ÙØ´Ù Ø§ÙØªØ­ÙÙ ÙÙ Ø§ÙØ·ÙØ¨.",
-    "newTicketPercentSubjectS": "ØªØ°ÙØ±Ø© Ø¬Ø¯ÙØ¯Ø©: {subject}",
-    "newReplyOnPercentSubjectS": "Ø±Ø¯ Ø¬Ø¯ÙØ¯ Ø¹ÙÙ: {subject}",
-    "customerReplyOnPercentSubjectS": "Ø±Ø¯ Ø§ÙØ¹ÙÙÙ Ø¹ÙÙ: {subject}",
-    "ticketAssignedToYouPercentSubjectS": "ØªÙ ØªØ¹ÙÙÙ ØªØ°ÙØ±Ø© ÙÙ: {subject}",
-    "statusUpdatedPercentSubjectS": "ØªÙ ØªØ­Ø¯ÙØ« Ø§ÙØ­Ø§ÙØ©: {subject}",
+    "youDoNotHavePermissionToAccessTheAgentDashboard": "ليس لديك إذن للوصول إلى لوحة الوكيل.",
+    "youDoNotHavePermissionToAccessTheAdminArea": "ليس لديك إذن للوصول إلى منطقة الإدارة.",
+    "methodNotAllowed": "الطريقة غير مسموحة",
+    "ticketNotFound": "التذكرة غير موجودة",
+    "agentAccessRequired": "يتطلب صلاحية وكيل.",
+    "adminAccessRequired": "يتطلب صلاحية مسؤول.",
+    "subjectIsRequired": "الموضوع مطلوب.",
+    "descriptionIsRequired": "الوصف مطلوب.",
+    "youCannotViewThisTicket": "لا يمكنك عرض هذه التذكرة.",
+    "youCannotReplyToThisTicket": "لا يمكنك الرد على هذه التذكرة.",
+    "youCannotCloseThisTicket": "لا يمكنك إغلاق هذه التذكرة.",
+    "youCannotReopenThisTicket": "لا يمكنك إعادة فتح هذه التذكرة.",
+    "youCanOnlyRateResolvedOrClosedTickets": "يمكنك تقييم التذاكر المحلولة أو المغلقة فقط.",
+    "thisTicketHasAlreadyBeenRated": "تم تقييم هذه التذكرة بالفعل.",
+    "ratingMustBeBetween1And5": "يجب أن يكون التقييم بين 1 و 5.",
+    "invalidRatingValue": "قيمة تقييم غير صالحة.",
+    "youCannotUpdateThisTicket": "لا يمكنك تحديث هذه التذكرة.",
+    "agentNotFound": "الوكيل غير موجود",
+    "invalidStatus": "حالة غير صالحة.",
+    "invalidPriority": "أولوية غير صالحة.",
+    "onlyInternalNotesCanBePinned": "يمكن تثبيت الملاحظات الداخلية فقط.",
+    "macroNotFound": "الماكرو غير موجود",
+    "replyNotFound": "الرد غير موجود",
+    "guestTicketsAreNotEnabled": "تذاكر الضيوف غير مفعّلة.",
+    "nameIsRequired": "الاسم مطلوب.",
+    "emailIsRequired": "البريد الإلكتروني مطلوب.",
+    "ticketNotFoundee570b": "التذكرة غير موجودة.",
+    "thisTicketIsClosed": "هذه التذكرة مغلقة.",
+    "departmentNotFound": "القسم غير موجود",
+    "slaPolicyNotFound": "سياسة SLA غير موجودة",
+    "escalationRuleNotFound": "قاعدة التصعيد غير موجودة",
+    "tagNotFound": "الوسم غير موجود",
+    "cannedResponseNotFound": "الرد الجاهز غير موجود",
+    "titleIsRequired": "العنوان مطلوب.",
+    "inboundEmailProcessingIsDisabled": "معالجة البريد الوارد معطلة.",
+    "requestVerificationFailed": "فشل التحقق من الطلب.",
+    "newTicketPercentSubjectS": "تذكرة جديدة: {subject}",
+    "newReplyOnPercentSubjectS": "رد جديد على: {subject}",
+    "customerReplyOnPercentSubjectS": "رد العميل على: {subject}",
+    "ticketAssignedToYouPercentSubjectS": "تم تعيين تذكرة لك: {subject}",
+    "statusUpdatedPercentSubjectS": "تم تحديث الحالة: {subject}",
     "percentBreachTypeSPercentSubjectS": "{breach_type}: {subject}",
-    "checkAllOpenTicketsForSlaBreachesAndSendWarnings": "ÙØ­Øµ Ø¬ÙÙØ¹ Ø§ÙØªØ°Ø§ÙØ± Ø§ÙÙÙØªÙØ­Ø© ÙØ§ÙØªÙØ§ÙØ§Øª SLA ÙØ¥Ø±Ø³Ø§Ù ØªØ­Ø°ÙØ±Ø§Øª.",
-    "minutesBeforeSlaDeadlineToTriggerWarningDefault30": "Ø¯ÙØ§Ø¦Ù ÙØ¨Ù ÙÙØ¹Ø¯ SLA ÙØ¥Ø·ÙØ§Ù ØªØ­Ø°ÙØ± (Ø§ÙØªØ±Ø§Ø¶Ù: 30)",
-    "checkingSlaDeadlinesForAllOpenTickets": "Ø¬Ø§Ø±Ù ÙØ­Øµ ÙÙØ§Ø¹ÙØ¯ SLA ÙØ¬ÙÙØ¹ Ø§ÙØªØ°Ø§ÙØ± Ø§ÙÙÙØªÙØ­Ø©...",
-    "slaCheckCompletePercentBreachedDBreachesDetectedPercentWarnedDWarningsSent": "Ø§ÙØªÙÙ ÙØ­Øµ SLA: ØªÙ Ø§ÙØªØ´Ø§Ù %(breached)d Ø§ÙØªÙØ§ÙØ ØªÙ Ø¥Ø±Ø³Ø§Ù %(warned)d ØªØ­Ø°ÙØ±.",
-    "autoCloseTicketsThatHaveBeenResolvedForAConfigurableNumberOfDays": "Ø¥ØºÙØ§Ù Ø§ÙØªØ°Ø§ÙØ± ØªÙÙØ§Ø¦ÙØ§ Ø§ÙØªÙ ØªÙ Ø­ÙÙØ§ ÙÙØ° Ø¹Ø¯Ø¯ ÙØ§Ø¨Ù ÙÙØªÙÙØ¦Ø© ÙÙ Ø§ÙØ£ÙØ§Ù.",
-    "daysAfterResolutionToAutoCloseOverridesSetting": "Ø§ÙØ£ÙØ§Ù Ø¨Ø¹Ø¯ Ø§ÙØ­Ù ÙÙØ¥ØºÙØ§Ù Ø§ÙØªÙÙØ§Ø¦Ù (ÙØªØ¬Ø§ÙØ² Ø§ÙØ¥Ø¹Ø¯Ø§Ø¯)",
-    "showWhatWouldBeClosedWithoutMakingChanges": "Ø¹Ø±Ø¶ ÙØ§ Ø³ÙØªÙ Ø¥ØºÙØ§ÙÙ Ø¯ÙÙ Ø¥Ø¬Ø±Ø§Ø¡ ØªØºÙÙØ±Ø§Øª",
-    "dryRunWouldClosePercentCountDTicketsResolvedMoreThanPercentDaysDDaysAgo": "[ØªØ¬Ø±Ø¨Ø©] Ø³ÙØªÙ Ø¥ØºÙØ§Ù %(count)d ØªØ°ÙØ±Ø© ØªÙ Ø­ÙÙØ§ ÙÙØ° Ø£ÙØ«Ø± ÙÙ %(days)d ÙÙÙ.",
-    "noResolvedTicketsToAutoClose": "ÙØ§ ØªÙØ¬Ø¯ ØªØ°Ø§ÙØ± ÙØ­ÙÙÙØ© ÙÙØ¥ØºÙØ§Ù Ø§ÙØªÙÙØ§Ø¦Ù.",
-    "autoClosedPercentCountDTicketsThatWereResolvedMoreThanPercentDaysDDaysAgo": "ØªÙ Ø¥ØºÙØ§Ù %(count)d ØªØ°ÙØ±Ø© ØªÙÙØ§Ø¦ÙØ§ ØªÙ Ø­ÙÙØ§ ÙÙØ° Ø£ÙØ«Ø± ÙÙ %(days)d ÙÙÙ.",
-    "evaluateAllActiveEscalationRulesAgainstOpenTickets": "ØªÙÙÙÙ Ø¬ÙÙØ¹ ÙÙØ§Ø¹Ø¯ Ø§ÙØªØµØ¹ÙØ¯ Ø§ÙÙØ´Ø·Ø© Ø¹ÙÙ Ø§ÙØªØ°Ø§ÙØ± Ø§ÙÙÙØªÙØ­Ø©.",
-    "evaluatingEscalationRules": "Ø¬Ø§Ø±Ù ØªÙÙÙÙ ÙÙØ§Ø¹Ø¯ Ø§ÙØªØµØ¹ÙØ¯...",
-    "escalationEvaluationCompletePercentCountDActionsTaken": "Ø§ÙØªÙÙ ØªÙÙÙÙ Ø§ÙØªØµØ¹ÙØ¯: ØªÙ Ø§ØªØ®Ø§Ø° %(count)d Ø¥Ø¬Ø±Ø§Ø¡.",
-    "newSupportTicketCreated": "ØªÙ Ø¥ÙØ´Ø§Ø¡ ØªØ°ÙØ±Ø© Ø¯Ø¹Ù Ø¬Ø¯ÙØ¯Ø©",
-    "yourSupportTicketHasBeenCreatedSuccessfully": "ØªÙ Ø¥ÙØ´Ø§Ø¡ ØªØ°ÙØ±Ø© Ø§ÙØ¯Ø¹Ù Ø¨ÙØ¬Ø§Ø­.",
-    "reference": "Ø§ÙÙØ±Ø¬Ø¹:",
-    "subject": "Ø§ÙÙÙØ¶ÙØ¹:",
-    "priority": "Ø§ÙØ£ÙÙÙÙØ©:",
-    "status": "Ø§ÙØ­Ø§ÙØ©:",
-    "description": "Ø§ÙÙØµÙ:",
-    "ourTeamWillReviewYourTicketShortlyYouWillReceiveUpdatesAsYourTicketProgresses": "Ø³ÙÙÙÙ ÙØ±ÙÙÙØ§ Ø¨ÙØ±Ø§Ø¬Ø¹Ø© ØªØ°ÙØ±ØªÙ ÙØ±ÙØ¨Ø§. Ø³ØªØªÙÙÙ ØªØ­Ø¯ÙØ«Ø§Øª ÙØ¹ ØªÙØ¯Ù ØªØ°ÙØ±ØªÙ.",
-    "thisIsAnAutomatedMessageFromTheSupportSystemPleaseDoNotReplyDirectlyToThisEmail": "ÙØ°Ù Ø±Ø³Ø§ÙØ© ØªÙÙØ§Ø¦ÙØ© ÙÙ ÙØ¸Ø§Ù Ø§ÙØ¯Ø¹Ù. ÙØ±Ø¬Ù Ø¹Ø¯Ù Ø§ÙØ±Ø¯ ÙØ¨Ø§Ø´Ø±Ø© Ø¹ÙÙ ÙØ°Ø§ Ø§ÙØ¨Ø±ÙØ¯.",
-    "newReplyOnTicket": "Ø±Ø¯ Ø¬Ø¯ÙØ¯ Ø¹ÙÙ Ø§ÙØªØ°ÙØ±Ø©",
-    "aNewReplyHasBeenAdded": "ØªÙØª Ø¥Ø¶Ø§ÙØ© Ø±Ø¯ Ø¬Ø¯ÙØ¯:",
-    "logInToYourAccountToViewTheFullConversationAndRespond": "Ø³Ø¬Ù Ø§ÙØ¯Ø®ÙÙ Ø¥ÙÙ Ø­Ø³Ø§Ø¨Ù ÙØ¹Ø±Ø¶ Ø§ÙÙØ­Ø§Ø¯Ø«Ø© Ø§ÙÙØ§ÙÙØ© ÙØ§ÙØ±Ø¯.",
-    "ticketAssignedToYou": "ØªÙ ØªØ¹ÙÙÙ ØªØ°ÙØ±Ø© ÙÙ",
-    "aSupportTicketHasBeenAssignedToYou": "ØªÙ ØªØ¹ÙÙÙ ØªØ°ÙØ±Ø© Ø¯Ø¹Ù ÙÙ.",
-    "department": "Ø§ÙÙØ³Ù:",
-    "pleaseReviewAndRespondToThisTicketAtYourEarliestConvenience": "ÙØ±Ø¬Ù Ø§ÙÙØ±Ø§Ø¬Ø¹Ø© ÙØ§ÙØ±Ø¯ Ø¹ÙÙ ÙØ°Ù Ø§ÙØªØ°ÙØ±Ø© ÙÙ Ø£ÙØ±Ø¨ ÙÙØª.",
-    "thisIsAnAutomatedMessageFromTheSupportSystem": "ÙØ°Ù Ø±Ø³Ø§ÙØ© ØªÙÙØ§Ø¦ÙØ© ÙÙ ÙØ¸Ø§Ù Ø§ÙØ¯Ø¹Ù.",
-    "ticketStatusUpdated": "ØªÙ ØªØ­Ø¯ÙØ« Ø­Ø§ÙØ© Ø§ÙØªØ°ÙØ±Ø©",
-    "logInToYourAccountToViewTheFullDetailsOfYourTicket": "Ø³Ø¬Ù Ø§ÙØ¯Ø®ÙÙ Ø¥ÙÙ Ø­Ø³Ø§Ø¨Ù ÙØ¹Ø±Ø¶ Ø¬ÙÙØ¹ ØªÙØ§ØµÙÙ ØªØ°ÙØ±ØªÙ.",
-    "slaBreachAlert": "ØªÙØ¨ÙÙ Ø§ÙØªÙØ§Ù SLA",
-    "breachType": "ÙÙØ¹ Ø§ÙØ§ÙØªÙØ§Ù:",
-    "assignedTo": "ÙØ¹ÙÙÙÙ Ø¥ÙÙ:",
-    "immediateActionIsRequired": "ÙØªØ·ÙØ¨ Ø¥Ø¬Ø±Ø§Ø¡ ÙÙØ±Ù.",
-    "pleaseReviewThisTicketAndTakeAppropriateAction": "ÙØ±Ø¬Ù ÙØ±Ø§Ø¬Ø¹Ø© ÙØ°Ù Ø§ÙØªØ°ÙØ±Ø© ÙØ§ØªØ®Ø§Ø° Ø§ÙØ¥Ø¬Ø±Ø§Ø¡ Ø§ÙÙÙØ§Ø³Ø¨.",
-    "thisIsAnAutomatedSlaMonitoringAlertFromTheSupportSystem": "ÙØ°Ø§ ØªÙØ¨ÙÙ ÙØ±Ø§ÙØ¨Ø© SLA ØªÙÙØ§Ø¦Ù ÙÙ ÙØ¸Ø§Ù Ø§ÙØ¯Ø¹Ù.",
-    "ticketEscalated": "ØªÙ ØªØµØ¹ÙØ¯ Ø§ÙØªØ°ÙØ±Ø©",
-    "reason": "Ø§ÙØ³Ø¨Ø¨:",
-    "thisTicketRequiresImmediateAttentionPleaseReviewAndTakeAction": "ØªØªØ·ÙØ¨ ÙØ°Ù Ø§ÙØªØ°ÙØ±Ø© Ø§ÙØªÙØ§ÙØ§ ÙÙØ±ÙØ§. ÙØ±Ø¬Ù Ø§ÙÙØ±Ø§Ø¬Ø¹Ø© ÙØ§ØªØ®Ø§Ø° Ø¥Ø¬Ø±Ø§Ø¡.",
-    "thisIsAnAutomatedEscalationAlertFromTheSupportSystem": "ÙØ°Ø§ ØªÙØ¨ÙÙ ØªØµØ¹ÙØ¯ ØªÙÙØ§Ø¦Ù ÙÙ ÙØ¸Ø§Ù Ø§ÙØ¯Ø¹Ù.",
-    "ticketResolved": "ØªÙ Ø­Ù Ø§ÙØªØ°ÙØ±Ø©",
-    "ifYouBelieveThisIssueIsNotFullyResolvedYouCanReopenTheTicketByLoggingIntoYourAccount": "Ø¥Ø°Ø§ ÙÙØª ØªØ¹ØªÙØ¯ Ø£Ù ÙØ°Ù Ø§ÙÙØ´ÙÙØ© ÙÙ ØªÙØ­Ù Ø¨Ø§ÙÙØ§ÙÙØ ÙÙÙÙÙ Ø¥Ø¹Ø§Ø¯Ø© ÙØªØ­ Ø§ÙØªØ°ÙØ±Ø© Ø¨ØªØ³Ø¬ÙÙ Ø§ÙØ¯Ø®ÙÙ.",
-    "thankYouForReachingOutToUsWeHopeWeWereAbleToHelp": "Ø´ÙØ±Ø§ ÙØªÙØ§ØµÙÙ ÙØ¹ÙØ§. ÙØ£ÙÙ Ø£ÙÙØ§ ØªÙÙÙØ§ ÙÙ ÙØ³Ø§Ø¹Ø¯ØªÙ!",
-    "escalatedSupport": "Ø§ÙØ¯Ø¹Ù Ø§ÙÙØªØµØ§Ø¹Ø¯"
+    "checkAllOpenTicketsForSlaBreachesAndSendWarnings": "فحص جميع التذاكر المفتوحة لانتهاكات SLA وإرسال تحذيرات.",
+    "minutesBeforeSlaDeadlineToTriggerWarningDefault30": "دقائق قبل موعد SLA لإطلاق تحذير (افتراضي: 30)",
+    "checkingSlaDeadlinesForAllOpenTickets": "جارٍ فحص مواعيد SLA لجميع التذاكر المفتوحة...",
+    "slaCheckCompletePercentBreachedDBreachesDetectedPercentWarnedDWarningsSent": "اكتمل فحص SLA: تم اكتشاف %(breached)d انتهاك، تم إرسال %(warned)d تحذير.",
+    "autoCloseTicketsThatHaveBeenResolvedForAConfigurableNumberOfDays": "إغلاق التذاكر تلقائيا التي تم حلها منذ عدد قابل للتهيئة من الأيام.",
+    "daysAfterResolutionToAutoCloseOverridesSetting": "الأيام بعد الحل للإغلاق التلقائي (يتجاوز الإعداد)",
+    "showWhatWouldBeClosedWithoutMakingChanges": "عرض ما سيتم إغلاقه دون إجراء تغييرات",
+    "dryRunWouldClosePercentCountDTicketsResolvedMoreThanPercentDaysDDaysAgo": "[تجربة] سيتم إغلاق %(count)d تذكرة تم حلها منذ أكثر من %(days)d يوم.",
+    "noResolvedTicketsToAutoClose": "لا توجد تذاكر محلولة للإغلاق التلقائي.",
+    "autoClosedPercentCountDTicketsThatWereResolvedMoreThanPercentDaysDDaysAgo": "تم إغلاق %(count)d تذكرة تلقائيا تم حلها منذ أكثر من %(days)d يوم.",
+    "evaluateAllActiveEscalationRulesAgainstOpenTickets": "تقييم جميع قواعد التصعيد النشطة على التذاكر المفتوحة.",
+    "evaluatingEscalationRules": "جارٍ تقييم قواعد التصعيد...",
+    "escalationEvaluationCompletePercentCountDActionsTaken": "اكتمل تقييم التصعيد: تم اتخاذ %(count)d إجراء.",
+    "newSupportTicketCreated": "تم إنشاء تذكرة دعم جديدة",
+    "yourSupportTicketHasBeenCreatedSuccessfully": "تم إنشاء تذكرة الدعم بنجاح.",
+    "reference": "المرجع:",
+    "subject": "الموضوع:",
+    "priority": "الأولوية:",
+    "status": "الحالة:",
+    "description": "الوصف:",
+    "ourTeamWillReviewYourTicketShortlyYouWillReceiveUpdatesAsYourTicketProgresses": "سيقوم فريقنا بمراجعة تذكرتك قريبا. ستتلقى تحديثات مع تقدم تذكرتك.",
+    "thisIsAnAutomatedMessageFromTheSupportSystemPleaseDoNotReplyDirectlyToThisEmail": "هذه رسالة تلقائية من نظام الدعم. يرجى عدم الرد مباشرة على هذا البريد.",
+    "newReplyOnTicket": "رد جديد على التذكرة",
+    "aNewReplyHasBeenAdded": "تمت إضافة رد جديد:",
+    "logInToYourAccountToViewTheFullConversationAndRespond": "سجل الدخول إلى حسابك لعرض المحادثة الكاملة والرد.",
+    "ticketAssignedToYou": "تم تعيين تذكرة لك",
+    "aSupportTicketHasBeenAssignedToYou": "تم تعيين تذكرة دعم لك.",
+    "department": "القسم:",
+    "pleaseReviewAndRespondToThisTicketAtYourEarliestConvenience": "يرجى المراجعة والرد على هذه التذكرة في أقرب وقت.",
+    "thisIsAnAutomatedMessageFromTheSupportSystem": "هذه رسالة تلقائية من نظام الدعم.",
+    "ticketStatusUpdated": "تم تحديث حالة التذكرة",
+    "logInToYourAccountToViewTheFullDetailsOfYourTicket": "سجل الدخول إلى حسابك لعرض جميع تفاصيل تذكرتك.",
+    "slaBreachAlert": "تنبيه انتهاك SLA",
+    "breachType": "نوع الانتهاك:",
+    "assignedTo": "معيَّن إلى:",
+    "immediateActionIsRequired": "يتطلب إجراء فوري.",
+    "pleaseReviewThisTicketAndTakeAppropriateAction": "يرجى مراجعة هذه التذكرة واتخاذ الإجراء المناسب.",
+    "thisIsAnAutomatedSlaMonitoringAlertFromTheSupportSystem": "هذا تنبيه مراقبة SLA تلقائي من نظام الدعم.",
+    "ticketEscalated": "تم تصعيد التذكرة",
+    "reason": "السبب:",
+    "thisTicketRequiresImmediateAttentionPleaseReviewAndTakeAction": "تتطلب هذه التذكرة اهتماما فوريا. يرجى المراجعة واتخاذ إجراء.",
+    "thisIsAnAutomatedEscalationAlertFromTheSupportSystem": "هذا تنبيه تصعيد تلقائي من نظام الدعم.",
+    "ticketResolved": "تم حل التذكرة",
+    "ifYouBelieveThisIssueIsNotFullyResolvedYouCanReopenTheTicketByLoggingIntoYourAccount": "إذا كنت تعتقد أن هذه المشكلة لم تُحل بالكامل، يمكنك إعادة فتح التذكرة بتسجيل الدخول.",
+    "thankYouForReachingOutToUsWeHopeWeWereAbleToHelp": "شكرا لتواصلك معنا. نأمل أننا تمكنا من مساعدتك!",
+    "escalatedSupport": "الدعم المتصاعد"
   },
   "wordpressStrings": {
     "percent1SOfPercent2S": "{arg1} of {arg2}",
@@ -1297,7 +1297,7 @@
     "areYouSureYouWantToDeleteThisTag": "Are you sure you want to delete this tag?",
     "areYouSureYouWantToRevokeThisToken": "Are you sure you want to revoke this token?",
     "assignToAgent": "Assign to Agent",
-    "assigned": "ØªÙ Ø§ÙØªØ¹ÙÙÙ",
+    "assigned": "تم التعيين",
     "assignedUnassigned": "Assigned / Unassigned",
     "assignee": "Assignee",
     "assignmentUpdated": "Assignment updated.",
@@ -1334,7 +1334,7 @@
     "chooseTheColorThemeForTheEscalatedAdminPanel": "Choose the color theme for the Escalated admin panel.",
     "clear": "Clear",
     "closeTicket": "Close Ticket",
-    "closed": "ÙØºÙÙ",
+    "closed": "مغلق",
     "closede23070": "Closed:",
     "color": "Color",
     "commentsOptional": "Comments (optional)",
@@ -1352,7 +1352,7 @@
     "created": "Created",
     "createdBy": "Created By",
     "created0c78da": "Created:",
-    "critical": "Ø­Ø±Ø¬",
+    "critical": "حرج",
     "dark": "Dark",
     "date": "Date",
     "default": "Default",
@@ -1387,7 +1387,7 @@
     "encryption": "Encryption",
     "enterActionsAsAJsonArrayEachActionShouldHaveTypeAndValueKeys": "Enter actions as a JSON array. Each action should have \\\"type\\\" and \\\"value\\\" keys.",
     "enterConditionsAsAJsonArrayEachConditionShouldHaveFieldOperatorAndValueKeys": "Enter conditions as a JSON array. Each condition should have \\\"field\\\", \\\"operator\\\", and \\\"value\\\" keys.",
-    "escalated": "ÙÙØµØ¹ÙÙØ¯",
+    "escalated": "مُصعَّد",
     "escalatedSettings": "Escalated Settings",
     "escalationRules": "Escalation Rules",
     "escalationRuleCreatedSuccessfully": "Escalation rule created successfully.",
@@ -1423,7 +1423,7 @@
     "guestTickets": "Guest Tickets",
     "guestTicketsAreDisabled": "Guest tickets are disabled.",
     "guestTicketsAreNotAvailable": "Guest tickets are not available.",
-    "high": "ÙØ±ØªÙØ¹",
+    "high": "مرتفع",
     "hoursSinceAssigned": "Hours Since Assigned",
     "hoursSinceCreated": "Hours Since Created",
     "hoursSinceUpdated": "Hours Since Updated",
@@ -1432,7 +1432,7 @@
     "imapServer": "IMAP Server",
     "ifUncheckedOnlyYouCanUseThisCannedResponse": "If unchecked, only you can use this canned response.",
     "ifUncheckedOnlyYouCanUseThisMacro": "If unchecked, only you can use this macro.",
-    "inProgress": "ÙÙØ¯ Ø§ÙØªÙÙÙØ°",
+    "inProgress": "قيد التنفيذ",
     "inboundEmail": "Inbound Email",
     "internalNote": "Internal Note",
     "internalNoteAddedSuccessfully": "Internal note added successfully.",
@@ -1452,7 +1452,7 @@
     "leaveBlankForATokenThatNeverExpires": "Leave blank for a token that never expires.",
     "leaveBlankToAutoGenerateFromName": "Leave blank to auto-generate from name.",
     "light": "Light",
-    "low": "ÙÙØ®ÙØ¶",
+    "low": "منخفض",
     "lowerNumbersExecuteFirst": "Lower numbers execute first.",
     "macroIdIsRequired": "Macro ID is required.",
     "macroAppliedSuccessfully": "Macro applied successfully.",
@@ -1465,7 +1465,7 @@
     "maxAttachmentsPerReply": "Max Attachments Per Reply",
     "maxFileSizeKb": "Max File Size (KB)",
     "maximumFileSizeForAttachmentsInKilobytes1024010Mb": "Maximum file size for attachments in kilobytes (10240 = 10 MB).",
-    "medium": "ÙØªÙØ³Ø·",
+    "medium": "متوسط",
     "myTickets": "My Tickets",
     "nA": "N/A",
     "name": "Name",
@@ -1494,7 +1494,7 @@
     "noteBodyIsRequired": "Note body is required.",
     "notifications": "Notifications",
     "numberOfDaysAfterWhichResolvedTicketsAreAutomaticallyClosed": "Number of days after which resolved tickets are automatically closed.",
-    "open": "ÙÙØªÙØ­",
+    "open": "مفتوح",
     "openTickets": "Open Tickets",
     "openedByPercent1SPercent2SAgo": "Opened by {arg1} {arg2} ago",
     "options": "Options",
@@ -1529,7 +1529,7 @@
     "ref": "Ref:",
     "reference": "Reference",
     "referencePercentS": "Reference: {value}",
-    "reopened": "Ø£ÙØ¹ÙØ¯ ÙØªØ­Ù",
+    "reopened": "أُعيد فتحه",
     "replied": "Replied",
     "reply": "Reply",
     "replyAddedSuccessfully": "Reply added successfully.",
@@ -1541,7 +1541,7 @@
     "resolutionBreaches": "Resolution Breaches",
     "resolutionDue": "Resolution Due:",
     "resolutionSlaBreached": "Resolution SLA breached",
-    "resolved": "ØªÙ Ø§ÙØ­Ù",
+    "resolved": "تم الحل",
     "resolved5a8b9c": "Resolved:",
     "revoke": "Revoke",
     "ruleIsActive": "Rule is active",
@@ -1626,7 +1626,7 @@
     "triggerType": "Trigger Type",
     "typeYourReplyHere": "Type your reply here...",
     "urlToSendWebhookNotificationsForTicketEvents": "URL to send webhook notifications for ticket events.",
-    "unassignede57016": "ØºÙØ± ÙØ¹ÙÙÙÙ",
+    "unassignede57016": "غير معيَّن",
     "unauthorized": "Unauthorized.",
     "unfollowedTicket": "Unfollowed ticket.",
     "unknown": "Unknown",
@@ -1640,7 +1640,7 @@
     "updateTag": "Update Tag",
     "updateTags": "Update Tags",
     "updated": "Updated:",
-    "urgent": "Ø¹Ø§Ø¬Ù",
+    "urgent": "عاجل",
     "user": "User",
     "userAssociatedWithThisTokenNoLongerExists": "User associated with this token no longer exists.",
     "userIsNotAnAgent": "User is not an agent.",
@@ -1648,8 +1648,8 @@
     "username": "Username",
     "viewTicketPercentS": "View ticket: {value}",
     "visibility": "Visibility",
-    "waitingOnAgent": "Ø¨Ø§ÙØªØ¸Ø§Ø± Ø§ÙÙÙÙÙ",
-    "waitingOnCustomer": "Ø¨Ø§ÙØªØ¸Ø§Ø± Ø§ÙØ¹ÙÙÙ",
+    "waitingOnAgent": "بانتظار الوكيل",
+    "waitingOnCustomer": "بانتظار العميل",
     "webhookSecret": "Webhook Secret",
     "webhookUrl": "Webhook URL",
     "yes": "Yes",

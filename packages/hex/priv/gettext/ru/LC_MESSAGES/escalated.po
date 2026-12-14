@@ -3828,94 +3828,94 @@ msgid "filament.livewire.rating.noRating"
 msgstr "No rating submitted yet"
 
 msgid "djangoStrings.open"
-msgstr "ÐÑÐºÑÑÑÐ°"
+msgstr "Открыта"
 
 msgid "djangoStrings.inProgress"
-msgstr "Ð ÑÐ°Ð±Ð¾ÑÐµ"
+msgstr "В работе"
 
 msgid "djangoStrings.waitingOnCustomer"
-msgstr "ÐÐ¶Ð¸Ð´Ð°Ð½Ð¸Ðµ ÐºÐ»Ð¸ÐµÐ½ÑÐ°"
+msgstr "Ожидание клиента"
 
 msgid "djangoStrings.waitingOnAgent"
-msgstr "ÐÐ¶Ð¸Ð´Ð°Ð½Ð¸Ðµ Ð°Ð³ÐµÐ½ÑÐ°"
+msgstr "Ожидание агента"
 
 msgid "djangoStrings.escalated"
-msgstr "Ð­ÑÐºÐ°Ð»Ð¸ÑÐ¾Ð²Ð°Ð½Ð°"
+msgstr "Эскалирована"
 
 msgid "djangoStrings.resolved"
-msgstr "Ð ÐµÑÐµÐ½Ð°"
+msgstr "Решена"
 
 msgid "djangoStrings.closed"
-msgstr "ÐÐ°ÐºÑÑÑÐ°"
+msgstr "Закрыта"
 
 msgid "djangoStrings.reopened"
-msgstr "ÐÐµÑÐµÐ¾ÑÐºÑÑÑÐ°"
+msgstr "Переоткрыта"
 
 msgid "djangoStrings.low"
-msgstr "ÐÐ¸Ð·ÐºÐ¸Ð¹"
+msgstr "Низкий"
 
 msgid "djangoStrings.medium"
-msgstr "Ð¡ÑÐµÐ´Ð½Ð¸Ð¹"
+msgstr "Средний"
 
 msgid "djangoStrings.high"
-msgstr "ÐÑÑÐ¾ÐºÐ¸Ð¹"
+msgstr "Высокий"
 
 msgid "djangoStrings.urgent"
-msgstr "Ð¡ÑÐ¾ÑÐ½ÑÐ¹"
+msgstr "Срочный"
 
 msgid "djangoStrings.critical"
-msgstr "ÐÑÐ¸ÑÐ¸ÑÐµÑÐºÐ¸Ð¹"
+msgstr "Критический"
 
 msgid "djangoStrings.reply"
-msgstr "ÐÑÐ²ÐµÑ"
+msgstr "Ответ"
 
 msgid "djangoStrings.internalNote"
-msgstr "ÐÐ½ÑÑÑÐµÐ½Ð½ÑÑ Ð·Ð°Ð¼ÐµÑÐºÐ°"
+msgstr "Внутренняя заметка"
 
 msgid "djangoStrings.system"
-msgstr "Ð¡Ð¸ÑÑÐµÐ¼Ð°"
+msgstr "Система"
 
 msgid "djangoStrings.created"
-msgstr "Ð¡Ð¾Ð·Ð´Ð°Ð½Ð°"
+msgstr "Создана"
 
 msgid "djangoStrings.statusChanged"
-msgstr "Ð¡ÑÐ°ÑÑÑ Ð¸Ð·Ð¼ÐµÐ½ÐµÐ½"
+msgstr "Статус изменен"
 
 msgid "djangoStrings.priorityChanged"
-msgstr "ÐÑÐ¸Ð¾ÑÐ¸ÑÐµÑ Ð¸Ð·Ð¼ÐµÐ½ÐµÐ½"
+msgstr "Приоритет изменен"
 
 msgid "djangoStrings.assigned"
-msgstr "ÐÐ°Ð·Ð½Ð°ÑÐµÐ½Ð°"
+msgstr "Назначена"
 
 msgid "djangoStrings.unassigned"
-msgstr "ÐÐµ Ð½Ð°Ð·Ð½Ð°ÑÐµÐ½Ð°"
+msgstr "Не назначена"
 
 msgid "djangoStrings.replyAdded"
-msgstr "ÐÑÐ²ÐµÑ Ð´Ð¾Ð±Ð°Ð²Ð»ÐµÐ½"
+msgstr "Ответ добавлен"
 
 msgid "djangoStrings.noteAdded"
-msgstr "ÐÐ°Ð¼ÐµÑÐºÐ° Ð´Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð°"
+msgstr "Заметка добавлена"
 
 msgid "djangoStrings.tagAdded"
-msgstr "Ð¢ÐµÐ³ Ð´Ð¾Ð±Ð°Ð²Ð»ÐµÐ½"
+msgstr "Тег добавлен"
 
 msgid "djangoStrings.tagRemoved"
-msgstr "Ð¢ÐµÐ³ ÑÐ´Ð°Ð»ÐµÐ½"
+msgstr "Тег удален"
 
 msgid "djangoStrings.departmentChanged"
-msgstr "ÐÑÐ´ÐµÐ» Ð¸Ð·Ð¼ÐµÐ½ÐµÐ½"
+msgstr "Отдел изменен"
 
 msgid "djangoStrings.slaBreached"
-msgstr "SLA Ð½Ð°ÑÑÑÐµÐ½"
+msgstr "SLA нарушен"
 
 msgid "djangoStrings.attachmentAdded"
-msgstr "ÐÐ»Ð¾Ð¶ÐµÐ½Ð¸Ðµ Ð´Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð¾"
+msgstr "Вложение добавлено"
 
 msgid "djangoStrings.merged"
-msgstr "ÐÐ±ÑÐµÐ´Ð¸Ð½ÐµÐ½Ð°"
+msgstr "Объединена"
 
 msgid "djangoStrings.slaBreach"
-msgstr "ÐÐ°ÑÑÑÐµÐ½Ð¸Ðµ SLA"
+msgstr "Нарушение SLA"
 
 msgid "djangoStrings.priorityChange"
 msgstr "Priority Change"
@@ -3942,10 +3942,10 @@ msgid "djangoStrings.spam"
 msgstr "Spam"
 
 msgid "djangoStrings.slaPolicy"
-msgstr "ÐÐ¾Ð»Ð¸ÑÐ¸ÐºÐ° SLA"
+msgstr "Политика SLA"
 
 msgid "djangoStrings.slaPolicies"
-msgstr "ÐÐ¾Ð»Ð¸ÑÐ¸ÐºÐ¸ SLA"
+msgstr "Политики SLA"
 
 msgid "djangoStrings.ticketActivities"
 msgstr "Ticket activities"
@@ -3984,7 +3984,7 @@ msgid "djangoStrings.methodNotAllowed"
 msgstr "Method not allowed"
 
 msgid "djangoStrings.ticketNotFound"
-msgstr "ÐÐ°ÑÐ²ÐºÐ° Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ð°"
+msgstr "Заявка не найдена"
 
 msgid "djangoStrings.agentAccessRequired"
 msgstr "Agent access required."
@@ -3993,10 +3993,10 @@ msgid "djangoStrings.adminAccessRequired"
 msgstr "Admin access required."
 
 msgid "djangoStrings.subjectIsRequired"
-msgstr "Ð¢ÐµÐ¼Ð° Ð¾Ð±ÑÐ·Ð°ÑÐµÐ»ÑÐ½Ð°."
+msgstr "Тема обязательна."
 
 msgid "djangoStrings.descriptionIsRequired"
-msgstr "ÐÐ¿Ð¸ÑÐ°Ð½Ð¸Ðµ Ð¾Ð±ÑÐ·Ð°ÑÐµÐ»ÑÐ½Ð¾."
+msgstr "Описание обязательно."
 
 msgid "djangoStrings.youCannotViewThisTicket"
 msgstr "You cannot view this ticket."
@@ -4047,16 +4047,16 @@ msgid "djangoStrings.guestTicketsAreNotEnabled"
 msgstr "Guest tickets are not enabled."
 
 msgid "djangoStrings.nameIsRequired"
-msgstr "ÐÐ¼Ñ Ð¾Ð±ÑÐ·Ð°ÑÐµÐ»ÑÐ½Ð¾."
+msgstr "Имя обязательно."
 
 msgid "djangoStrings.emailIsRequired"
-msgstr "Ð­Ð»ÐµÐºÑÑÐ¾Ð½Ð½Ð°Ñ Ð¿Ð¾ÑÑÐ° Ð¾Ð±ÑÐ·Ð°ÑÐµÐ»ÑÐ½Ð°."
+msgstr "Электронная почта обязательна."
 
 msgid "djangoStrings.ticketNotFoundee570b"
-msgstr "ÐÐ°ÑÐ²ÐºÐ° Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½Ð°."
+msgstr "Заявка не найдена."
 
 msgid "djangoStrings.thisTicketIsClosed"
-msgstr "Ð­ÑÐ° Ð·Ð°ÑÐ²ÐºÐ° Ð·Ð°ÐºÑÑÑÐ°."
+msgstr "Эта заявка закрыта."
 
 msgid "djangoStrings.departmentNotFound"
 msgstr "Department not found"
@@ -4074,7 +4074,7 @@ msgid "djangoStrings.cannedResponseNotFound"
 msgstr "Canned response not found"
 
 msgid "djangoStrings.titleIsRequired"
-msgstr "ÐÐ°Ð³Ð¾Ð»Ð¾Ð²Ð¾Ðº Ð¾Ð±ÑÐ·Ð°ÑÐµÐ»ÐµÐ½."
+msgstr "Заголовок обязателен."
 
 msgid "djangoStrings.inboundEmailProcessingIsDisabled"
 msgstr "Inbound email processing is disabled."
@@ -4083,7 +4083,7 @@ msgid "djangoStrings.requestVerificationFailed"
 msgstr "Request verification failed."
 
 msgid "djangoStrings.newTicketPercentSubjectS"
-msgstr "ÐÐ¾Ð²Ð°Ñ Ð·Ð°ÑÐ²ÐºÐ°: {subject}"
+msgstr "Новая заявка: {subject}"
 
 msgid "djangoStrings.newReplyOnPercentSubjectS"
 msgstr "New reply on: {subject}"
@@ -4140,25 +4140,25 @@ msgid "djangoStrings.escalationEvaluationCompletePercentCountDActionsTaken"
 msgstr "Escalation evaluation complete: %(count)d actions taken."
 
 msgid "djangoStrings.newSupportTicketCreated"
-msgstr "ÐÐ¾Ð²Ð°Ñ Ð·Ð°ÑÐ²ÐºÐ° Ð¿Ð¾Ð´Ð´ÐµÑÐ¶ÐºÐ¸"
+msgstr "Новая заявка поддержки"
 
 msgid "djangoStrings.yourSupportTicketHasBeenCreatedSuccessfully"
 msgstr "Your support ticket has been created successfully."
 
 msgid "djangoStrings.reference"
-msgstr "Ð¡ÑÑÐ»ÐºÐ°:"
+msgstr "Ссылка:"
 
 msgid "djangoStrings.subject"
-msgstr "Ð¢ÐµÐ¼Ð°:"
+msgstr "Тема:"
 
 msgid "djangoStrings.priority"
-msgstr "ÐÑÐ¸Ð¾ÑÐ¸ÑÐµÑ:"
+msgstr "Приоритет:"
 
 msgid "djangoStrings.status"
-msgstr "Ð¡ÑÐ°ÑÑÑ:"
+msgstr "Статус:"
 
 msgid "djangoStrings.description"
-msgstr "ÐÐ¿Ð¸ÑÐ°Ð½Ð¸Ðµ:"
+msgstr "Описание:"
 
 msgid "djangoStrings.ourTeamWillReviewYourTicketShortlyYouWillReceiveUpdatesAsYourTicketProgresses"
 msgstr "Our team will review your ticket shortly. You will receive updates as your ticket progresses."
@@ -4176,13 +4176,13 @@ msgid "djangoStrings.logInToYourAccountToViewTheFullConversationAndRespond"
 msgstr "Log in to your account to view the full conversation and respond."
 
 msgid "djangoStrings.ticketAssignedToYou"
-msgstr "ÐÐ°ÑÐ²ÐºÐ° Ð½Ð°Ð·Ð½Ð°ÑÐµÐ½Ð° Ð²Ð°Ð¼"
+msgstr "Заявка назначена вам"
 
 msgid "djangoStrings.aSupportTicketHasBeenAssignedToYou"
-msgstr "ÐÐ°Ð¼ Ð½Ð°Ð·Ð½Ð°ÑÐµÐ½Ð° Ð·Ð°ÑÐ²ÐºÐ°."
+msgstr "Вам назначена заявка."
 
 msgid "djangoStrings.department"
-msgstr "ÐÑÐ´ÐµÐ»:"
+msgstr "Отдел:"
 
 msgid "djangoStrings.pleaseReviewAndRespondToThisTicketAtYourEarliestConvenience"
 msgstr "Please review and respond to this ticket at your earliest convenience."
@@ -4191,19 +4191,19 @@ msgid "djangoStrings.thisIsAnAutomatedMessageFromTheSupportSystem"
 msgstr "This is an automated message from the support system."
 
 msgid "djangoStrings.ticketStatusUpdated"
-msgstr "Ð¡ÑÐ°ÑÑÑ Ð·Ð°ÑÐ²ÐºÐ¸ Ð¾Ð±Ð½Ð¾Ð²Ð»ÐµÐ½"
+msgstr "Статус заявки обновлен"
 
 msgid "djangoStrings.logInToYourAccountToViewTheFullDetailsOfYourTicket"
 msgstr "Log in to your account to view the full details of your ticket."
 
 msgid "djangoStrings.slaBreachAlert"
-msgstr "ÐÑÐµÐ´ÑÐ¿ÑÐµÐ¶Ð´ÐµÐ½Ð¸Ðµ Ð¾ Ð½Ð°ÑÑÑÐµÐ½Ð¸Ð¸ SLA"
+msgstr "Предупреждение о нарушении SLA"
 
 msgid "djangoStrings.breachType"
-msgstr "Ð¢Ð¸Ð¿ Ð½Ð°ÑÑÑÐµÐ½Ð¸Ñ:"
+msgstr "Тип нарушения:"
 
 msgid "djangoStrings.assignedTo"
-msgstr "ÐÐ°Ð·Ð½Ð°ÑÐµÐ½Ð°:"
+msgstr "Назначена:"
 
 msgid "djangoStrings.immediateActionIsRequired"
 msgstr "Immediate action is required."
@@ -4215,10 +4215,10 @@ msgid "djangoStrings.thisIsAnAutomatedSlaMonitoringAlertFromTheSupportSystem"
 msgstr "This is an automated SLA monitoring alert from the support system."
 
 msgid "djangoStrings.ticketEscalated"
-msgstr "ÐÐ°ÑÐ²ÐºÐ° ÑÑÐºÐ°Ð»Ð¸ÑÐ¾Ð²Ð°Ð½Ð°"
+msgstr "Заявка эскалирована"
 
 msgid "djangoStrings.reason"
-msgstr "ÐÑÐ¸ÑÐ¸Ð½Ð°:"
+msgstr "Причина:"
 
 msgid "djangoStrings.thisTicketRequiresImmediateAttentionPleaseReviewAndTakeAction"
 msgstr "This ticket requires immediate attention. Please review and take action."
@@ -4227,7 +4227,7 @@ msgid "djangoStrings.thisIsAnAutomatedEscalationAlertFromTheSupportSystem"
 msgstr "This is an automated escalation alert from the support system."
 
 msgid "djangoStrings.ticketResolved"
-msgstr "ÐÐ°ÑÐ²ÐºÐ° ÑÐµÑÐµÐ½Ð°"
+msgstr "Заявка решена"
 
 msgid "djangoStrings.ifYouBelieveThisIssueIsNotFullyResolvedYouCanReopenTheTicketByLoggingIntoYourAccount"
 msgstr "If you believe this issue is not fully resolved, you can reopen the ticket by logging into your account."
@@ -4236,7 +4236,7 @@ msgid "djangoStrings.thankYouForReachingOutToUsWeHopeWeWereAbleToHelp"
 msgstr "Thank you for reaching out to us. We hope we were able to help!"
 
 msgid "djangoStrings.escalatedSupport"
-msgstr "ÐÐ¾Ð´Ð´ÐµÑÐ¶ÐºÐ° Escalated"
+msgstr "Поддержка Escalated"
 
 msgid "wordpressStrings.percent1SOfPercent2S"
 msgstr "{arg1} of {arg2}"
@@ -4440,7 +4440,7 @@ msgid "wordpressStrings.assignToAgent"
 msgstr "Assign to Agent"
 
 msgid "wordpressStrings.assigned"
-msgstr "ÐÐ°Ð·Ð½Ð°ÑÐµÐ½Ð°"
+msgstr "Назначена"
 
 msgid "wordpressStrings.assignedUnassigned"
 msgstr "Assigned / Unassigned"
@@ -4551,7 +4551,7 @@ msgid "wordpressStrings.closeTicket"
 msgstr "Close Ticket"
 
 msgid "wordpressStrings.closed"
-msgstr "ÐÐ°ÐºÑÑÑÐ°"
+msgstr "Закрыта"
 
 msgid "wordpressStrings.closede23070"
 msgstr "Closed:"
@@ -4605,7 +4605,7 @@ msgid "wordpressStrings.created0c78da"
 msgstr "Created:"
 
 msgid "wordpressStrings.critical"
-msgstr "ÐÑÐ¸ÑÐ¸ÑÐµÑÐºÐ¸Ð¹"
+msgstr "Критический"
 
 msgid "wordpressStrings.dark"
 msgstr "Dark"
@@ -4710,7 +4710,7 @@ msgid "wordpressStrings.enterConditionsAsAJsonArrayEachConditionShouldHaveFieldO
 msgstr "Enter conditions as a JSON array. Each condition should have \\\"field\\\", \\\"operator\\\", and \\\"value\\\" keys."
 
 msgid "wordpressStrings.escalated"
-msgstr "Ð­ÑÐºÐ°Ð»Ð¸ÑÐ¾Ð²Ð°Ð½Ð°"
+msgstr "Эскалирована"
 
 msgid "wordpressStrings.escalatedSettings"
 msgstr "Escalated Settings"
@@ -4818,7 +4818,7 @@ msgid "wordpressStrings.guestTicketsAreNotAvailable"
 msgstr "Guest tickets are not available."
 
 msgid "wordpressStrings.high"
-msgstr "ÐÑÑÐ¾ÐºÐ¸Ð¹"
+msgstr "Высокий"
 
 msgid "wordpressStrings.hoursSinceAssigned"
 msgstr "Hours Since Assigned"
@@ -4845,7 +4845,7 @@ msgid "wordpressStrings.ifUncheckedOnlyYouCanUseThisMacro"
 msgstr "If unchecked, only you can use this macro."
 
 msgid "wordpressStrings.inProgress"
-msgstr "Ð ÑÐ°Ð±Ð¾ÑÐµ"
+msgstr "В работе"
 
 msgid "wordpressStrings.inboundEmail"
 msgstr "Inbound Email"
@@ -4905,7 +4905,7 @@ msgid "wordpressStrings.light"
 msgstr "Light"
 
 msgid "wordpressStrings.low"
-msgstr "ÐÐ¸Ð·ÐºÐ¸Ð¹"
+msgstr "Низкий"
 
 msgid "wordpressStrings.lowerNumbersExecuteFirst"
 msgstr "Lower numbers execute first."
@@ -4944,7 +4944,7 @@ msgid "wordpressStrings.maximumFileSizeForAttachmentsInKilobytes1024010Mb"
 msgstr "Maximum file size for attachments in kilobytes (10240 = 10 MB)."
 
 msgid "wordpressStrings.medium"
-msgstr "Ð¡ÑÐµÐ´Ð½Ð¸Ð¹"
+msgstr "Средний"
 
 msgid "wordpressStrings.myTickets"
 msgstr "My Tickets"
@@ -5031,7 +5031,7 @@ msgid "wordpressStrings.numberOfDaysAfterWhichResolvedTicketsAreAutomaticallyClo
 msgstr "Number of days after which resolved tickets are automatically closed."
 
 msgid "wordpressStrings.open"
-msgstr "ÐÑÐºÑÑÑÐ°"
+msgstr "Открыта"
 
 msgid "wordpressStrings.openTickets"
 msgstr "Open Tickets"
@@ -5136,7 +5136,7 @@ msgid "wordpressStrings.referencePercentS"
 msgstr "Reference: {value}"
 
 msgid "wordpressStrings.reopened"
-msgstr "ÐÐµÑÐµÐ¾ÑÐºÑÑÑÐ°"
+msgstr "Переоткрыта"
 
 msgid "wordpressStrings.replied"
 msgstr "Replied"
@@ -5172,7 +5172,7 @@ msgid "wordpressStrings.resolutionSlaBreached"
 msgstr "Resolution SLA breached"
 
 msgid "wordpressStrings.resolved"
-msgstr "Ð ÐµÑÐµÐ½Ð°"
+msgstr "Решена"
 
 msgid "wordpressStrings.resolved5a8b9c"
 msgstr "Resolved:"
@@ -5427,7 +5427,7 @@ msgid "wordpressStrings.urlToSendWebhookNotificationsForTicketEvents"
 msgstr "URL to send webhook notifications for ticket events."
 
 msgid "wordpressStrings.unassignede57016"
-msgstr "ÐÐµ Ð½Ð°Ð·Ð½Ð°ÑÐµÐ½Ð°"
+msgstr "Не назначена"
 
 msgid "wordpressStrings.unauthorized"
 msgstr "Unauthorized."
@@ -5469,7 +5469,7 @@ msgid "wordpressStrings.updated"
 msgstr "Updated:"
 
 msgid "wordpressStrings.urgent"
-msgstr "Ð¡ÑÐ¾ÑÐ½ÑÐ¹"
+msgstr "Срочный"
 
 msgid "wordpressStrings.user"
 msgstr "User"
@@ -5493,10 +5493,10 @@ msgid "wordpressStrings.visibility"
 msgstr "Visibility"
 
 msgid "wordpressStrings.waitingOnAgent"
-msgstr "ÐÐ¶Ð¸Ð´Ð°Ð½Ð¸Ðµ Ð°Ð³ÐµÐ½ÑÐ°"
+msgstr "Ожидание агента"
 
 msgid "wordpressStrings.waitingOnCustomer"
-msgstr "ÐÐ¶Ð¸Ð´Ð°Ð½Ð¸Ðµ ÐºÐ»Ð¸ÐµÐ½ÑÐ°"
+msgstr "Ожидание клиента"
 
 msgid "wordpressStrings.webhookSecret"
 msgstr "Webhook Secret"

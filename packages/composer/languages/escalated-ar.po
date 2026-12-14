@@ -3828,127 +3828,127 @@ msgid "filament.livewire.rating.noRating"
 msgstr "No rating submitted yet"
 
 msgid "djangoStrings.open"
-msgstr "ÙÙØªÙØ­"
+msgstr "مفتوح"
 
 msgid "djangoStrings.inProgress"
-msgstr "ÙÙØ¯ Ø§ÙØªÙÙÙØ°"
+msgstr "قيد التنفيذ"
 
 msgid "djangoStrings.waitingOnCustomer"
-msgstr "Ø¨Ø§ÙØªØ¸Ø§Ø± Ø§ÙØ¹ÙÙÙ"
+msgstr "بانتظار العميل"
 
 msgid "djangoStrings.waitingOnAgent"
-msgstr "Ø¨Ø§ÙØªØ¸Ø§Ø± Ø§ÙÙÙÙÙ"
+msgstr "بانتظار الوكيل"
 
 msgid "djangoStrings.escalated"
-msgstr "ÙÙØµØ¹ÙÙØ¯"
+msgstr "مُصعَّد"
 
 msgid "djangoStrings.resolved"
-msgstr "ØªÙ Ø§ÙØ­Ù"
+msgstr "تم الحل"
 
 msgid "djangoStrings.closed"
-msgstr "ÙØºÙÙ"
+msgstr "مغلق"
 
 msgid "djangoStrings.reopened"
-msgstr "Ø£ÙØ¹ÙØ¯ ÙØªØ­Ù"
+msgstr "أُعيد فتحه"
 
 msgid "djangoStrings.low"
-msgstr "ÙÙØ®ÙØ¶"
+msgstr "منخفض"
 
 msgid "djangoStrings.medium"
-msgstr "ÙØªÙØ³Ø·"
+msgstr "متوسط"
 
 msgid "djangoStrings.high"
-msgstr "ÙØ±ØªÙØ¹"
+msgstr "مرتفع"
 
 msgid "djangoStrings.urgent"
-msgstr "Ø¹Ø§Ø¬Ù"
+msgstr "عاجل"
 
 msgid "djangoStrings.critical"
-msgstr "Ø­Ø±Ø¬"
+msgstr "حرج"
 
 msgid "djangoStrings.reply"
-msgstr "Ø±Ø¯"
+msgstr "رد"
 
 msgid "djangoStrings.internalNote"
-msgstr "ÙÙØ§Ø­Ø¸Ø© Ø¯Ø§Ø®ÙÙØ©"
+msgstr "ملاحظة داخلية"
 
 msgid "djangoStrings.system"
-msgstr "Ø§ÙÙØ¸Ø§Ù"
+msgstr "النظام"
 
 msgid "djangoStrings.created"
-msgstr "ØªÙ Ø§ÙØ¥ÙØ´Ø§Ø¡"
+msgstr "تم الإنشاء"
 
 msgid "djangoStrings.statusChanged"
-msgstr "ØªÙ ØªØºÙÙØ± Ø§ÙØ­Ø§ÙØ©"
+msgstr "تم تغيير الحالة"
 
 msgid "djangoStrings.priorityChanged"
-msgstr "ØªÙ ØªØºÙÙØ± Ø§ÙØ£ÙÙÙÙØ©"
+msgstr "تم تغيير الأولوية"
 
 msgid "djangoStrings.assigned"
-msgstr "ØªÙ Ø§ÙØªØ¹ÙÙÙ"
+msgstr "تم التعيين"
 
 msgid "djangoStrings.unassigned"
-msgstr "ØºÙØ± ÙØ¹ÙÙÙÙ"
+msgstr "غير معيَّن"
 
 msgid "djangoStrings.replyAdded"
-msgstr "ØªÙØª Ø¥Ø¶Ø§ÙØ© Ø±Ø¯"
+msgstr "تمت إضافة رد"
 
 msgid "djangoStrings.noteAdded"
-msgstr "ØªÙØª Ø¥Ø¶Ø§ÙØ© ÙÙØ§Ø­Ø¸Ø©"
+msgstr "تمت إضافة ملاحظة"
 
 msgid "djangoStrings.tagAdded"
-msgstr "ØªÙØª Ø¥Ø¶Ø§ÙØ© ÙØ³Ù"
+msgstr "تمت إضافة وسم"
 
 msgid "djangoStrings.tagRemoved"
-msgstr "ØªÙØª Ø¥Ø²Ø§ÙØ© ÙØ³Ù"
+msgstr "تمت إزالة وسم"
 
 msgid "djangoStrings.departmentChanged"
-msgstr "ØªÙ ØªØºÙÙØ± Ø§ÙÙØ³Ù"
+msgstr "تم تغيير القسم"
 
 msgid "djangoStrings.slaBreached"
-msgstr "ØªÙ Ø§ÙØªÙØ§Ù SLA"
+msgstr "تم انتهاك SLA"
 
 msgid "djangoStrings.attachmentAdded"
-msgstr "ØªÙØª Ø¥Ø¶Ø§ÙØ© ÙØ±ÙÙ"
+msgstr "تمت إضافة مرفق"
 
 msgid "djangoStrings.merged"
-msgstr "ØªÙ Ø§ÙØ¯ÙØ¬"
+msgstr "تم الدمج"
 
 msgid "djangoStrings.slaBreach"
-msgstr "Ø§ÙØªÙØ§Ù SLA"
+msgstr "انتهاك SLA"
 
 msgid "djangoStrings.priorityChange"
-msgstr "ØªØºÙÙØ± Ø§ÙØ£ÙÙÙÙØ©"
+msgstr "تغيير الأولوية"
 
 msgid "djangoStrings.noResponse"
-msgstr "ÙØ§ Ø§Ø³ØªØ¬Ø§Ø¨Ø©"
+msgstr "لا استجابة"
 
 msgid "djangoStrings.customerReply"
-msgstr "Ø±Ø¯ Ø§ÙØ¹ÙÙÙ"
+msgstr "رد العميل"
 
 msgid "djangoStrings.timeBased"
-msgstr "ÙØ¨ÙÙ Ø¹ÙÙ Ø§ÙÙÙØª"
+msgstr "مبني على الوقت"
 
 msgid "djangoStrings.pending"
-msgstr "ÙÙØ¯ Ø§ÙØ§ÙØªØ¸Ø§Ø±"
+msgstr "قيد الانتظار"
 
 msgid "djangoStrings.processed"
-msgstr "ØªÙØª Ø§ÙÙØ¹Ø§ÙØ¬Ø©"
+msgstr "تمت المعالجة"
 
 msgid "djangoStrings.failed"
-msgstr "ÙØ´Ù"
+msgstr "فشل"
 
 msgid "djangoStrings.spam"
-msgstr "Ø¨Ø±ÙØ¯ ÙØ²Ø¹Ø¬"
+msgstr "بريد مزعج"
 
 msgid "djangoStrings.slaPolicy"
-msgstr "Ø³ÙØ§Ø³Ø© SLA"
+msgstr "سياسة SLA"
 
 msgid "djangoStrings.slaPolicies"
-msgstr "Ø³ÙØ§Ø³Ø§Øª SLA"
+msgstr "سياسات SLA"
 
 msgid "djangoStrings.ticketActivities"
-msgstr "Ø£ÙØ´Ø·Ø© Ø§ÙØªØ°Ø§ÙØ±"
+msgstr "أنشطة التذاكر"
 
 msgid "djangoStrings.mapOfPriorityToHoursEGLow24Medium8High4Urgent1Critical05"
 msgstr "Map of priority to hours, e.g. {\\\"low\\\": 24, \\\"medium\\\": 8, \\\"high\\\": 4, \\\"urgent\\\": 1, \\\"critical\\\": 0.5}"
@@ -3975,268 +3975,268 @@ msgid "djangoStrings.ratingFrom1To5"
 msgstr "Rating from 1 to 5"
 
 msgid "djangoStrings.youDoNotHavePermissionToAccessTheAgentDashboard"
-msgstr "ÙÙØ³ ÙØ¯ÙÙ Ø¥Ø°Ù ÙÙÙØµÙÙ Ø¥ÙÙ ÙÙØ­Ø© Ø§ÙÙÙÙÙ."
+msgstr "ليس لديك إذن للوصول إلى لوحة الوكيل."
 
 msgid "djangoStrings.youDoNotHavePermissionToAccessTheAdminArea"
-msgstr "ÙÙØ³ ÙØ¯ÙÙ Ø¥Ø°Ù ÙÙÙØµÙÙ Ø¥ÙÙ ÙÙØ·ÙØ© Ø§ÙØ¥Ø¯Ø§Ø±Ø©."
+msgstr "ليس لديك إذن للوصول إلى منطقة الإدارة."
 
 msgid "djangoStrings.methodNotAllowed"
-msgstr "Ø§ÙØ·Ø±ÙÙØ© ØºÙØ± ÙØ³ÙÙØ­Ø©"
+msgstr "الطريقة غير مسموحة"
 
 msgid "djangoStrings.ticketNotFound"
-msgstr "Ø§ÙØªØ°ÙØ±Ø© ØºÙØ± ÙÙØ¬ÙØ¯Ø©"
+msgstr "التذكرة غير موجودة"
 
 msgid "djangoStrings.agentAccessRequired"
-msgstr "ÙØªØ·ÙØ¨ ØµÙØ§Ø­ÙØ© ÙÙÙÙ."
+msgstr "يتطلب صلاحية وكيل."
 
 msgid "djangoStrings.adminAccessRequired"
-msgstr "ÙØªØ·ÙØ¨ ØµÙØ§Ø­ÙØ© ÙØ³Ø¤ÙÙ."
+msgstr "يتطلب صلاحية مسؤول."
 
 msgid "djangoStrings.subjectIsRequired"
-msgstr "Ø§ÙÙÙØ¶ÙØ¹ ÙØ·ÙÙØ¨."
+msgstr "الموضوع مطلوب."
 
 msgid "djangoStrings.descriptionIsRequired"
-msgstr "Ø§ÙÙØµÙ ÙØ·ÙÙØ¨."
+msgstr "الوصف مطلوب."
 
 msgid "djangoStrings.youCannotViewThisTicket"
-msgstr "ÙØ§ ÙÙÙÙÙ Ø¹Ø±Ø¶ ÙØ°Ù Ø§ÙØªØ°ÙØ±Ø©."
+msgstr "لا يمكنك عرض هذه التذكرة."
 
 msgid "djangoStrings.youCannotReplyToThisTicket"
-msgstr "ÙØ§ ÙÙÙÙÙ Ø§ÙØ±Ø¯ Ø¹ÙÙ ÙØ°Ù Ø§ÙØªØ°ÙØ±Ø©."
+msgstr "لا يمكنك الرد على هذه التذكرة."
 
 msgid "djangoStrings.youCannotCloseThisTicket"
-msgstr "ÙØ§ ÙÙÙÙÙ Ø¥ØºÙØ§Ù ÙØ°Ù Ø§ÙØªØ°ÙØ±Ø©."
+msgstr "لا يمكنك إغلاق هذه التذكرة."
 
 msgid "djangoStrings.youCannotReopenThisTicket"
-msgstr "ÙØ§ ÙÙÙÙÙ Ø¥Ø¹Ø§Ø¯Ø© ÙØªØ­ ÙØ°Ù Ø§ÙØªØ°ÙØ±Ø©."
+msgstr "لا يمكنك إعادة فتح هذه التذكرة."
 
 msgid "djangoStrings.youCanOnlyRateResolvedOrClosedTickets"
-msgstr "ÙÙÙÙÙ ØªÙÙÙÙ Ø§ÙØªØ°Ø§ÙØ± Ø§ÙÙØ­ÙÙÙØ© Ø£Ù Ø§ÙÙØºÙÙØ© ÙÙØ·."
+msgstr "يمكنك تقييم التذاكر المحلولة أو المغلقة فقط."
 
 msgid "djangoStrings.thisTicketHasAlreadyBeenRated"
-msgstr "ØªÙ ØªÙÙÙÙ ÙØ°Ù Ø§ÙØªØ°ÙØ±Ø© Ø¨Ø§ÙÙØ¹Ù."
+msgstr "تم تقييم هذه التذكرة بالفعل."
 
 msgid "djangoStrings.ratingMustBeBetween1And5"
-msgstr "ÙØ¬Ø¨ Ø£Ù ÙÙÙÙ Ø§ÙØªÙÙÙÙ Ø¨ÙÙ 1 Ù 5."
+msgstr "يجب أن يكون التقييم بين 1 و 5."
 
 msgid "djangoStrings.invalidRatingValue"
-msgstr "ÙÙÙØ© ØªÙÙÙÙ ØºÙØ± ØµØ§ÙØ­Ø©."
+msgstr "قيمة تقييم غير صالحة."
 
 msgid "djangoStrings.youCannotUpdateThisTicket"
-msgstr "ÙØ§ ÙÙÙÙÙ ØªØ­Ø¯ÙØ« ÙØ°Ù Ø§ÙØªØ°ÙØ±Ø©."
+msgstr "لا يمكنك تحديث هذه التذكرة."
 
 msgid "djangoStrings.agentNotFound"
-msgstr "Ø§ÙÙÙÙÙ ØºÙØ± ÙÙØ¬ÙØ¯"
+msgstr "الوكيل غير موجود"
 
 msgid "djangoStrings.invalidStatus"
-msgstr "Ø­Ø§ÙØ© ØºÙØ± ØµØ§ÙØ­Ø©."
+msgstr "حالة غير صالحة."
 
 msgid "djangoStrings.invalidPriority"
-msgstr "Ø£ÙÙÙÙØ© ØºÙØ± ØµØ§ÙØ­Ø©."
+msgstr "أولوية غير صالحة."
 
 msgid "djangoStrings.onlyInternalNotesCanBePinned"
-msgstr "ÙÙÙÙ ØªØ«Ø¨ÙØª Ø§ÙÙÙØ§Ø­Ø¸Ø§Øª Ø§ÙØ¯Ø§Ø®ÙÙØ© ÙÙØ·."
+msgstr "يمكن تثبيت الملاحظات الداخلية فقط."
 
 msgid "djangoStrings.macroNotFound"
-msgstr "Ø§ÙÙØ§ÙØ±Ù ØºÙØ± ÙÙØ¬ÙØ¯"
+msgstr "الماكرو غير موجود"
 
 msgid "djangoStrings.replyNotFound"
-msgstr "Ø§ÙØ±Ø¯ ØºÙØ± ÙÙØ¬ÙØ¯"
+msgstr "الرد غير موجود"
 
 msgid "djangoStrings.guestTicketsAreNotEnabled"
-msgstr "ØªØ°Ø§ÙØ± Ø§ÙØ¶ÙÙÙ ØºÙØ± ÙÙØ¹ÙÙØ©."
+msgstr "تذاكر الضيوف غير مفعّلة."
 
 msgid "djangoStrings.nameIsRequired"
-msgstr "Ø§ÙØ§Ø³Ù ÙØ·ÙÙØ¨."
+msgstr "الاسم مطلوب."
 
 msgid "djangoStrings.emailIsRequired"
-msgstr "Ø§ÙØ¨Ø±ÙØ¯ Ø§ÙØ¥ÙÙØªØ±ÙÙÙ ÙØ·ÙÙØ¨."
+msgstr "البريد الإلكتروني مطلوب."
 
 msgid "djangoStrings.ticketNotFoundee570b"
-msgstr "Ø§ÙØªØ°ÙØ±Ø© ØºÙØ± ÙÙØ¬ÙØ¯Ø©."
+msgstr "التذكرة غير موجودة."
 
 msgid "djangoStrings.thisTicketIsClosed"
-msgstr "ÙØ°Ù Ø§ÙØªØ°ÙØ±Ø© ÙØºÙÙØ©."
+msgstr "هذه التذكرة مغلقة."
 
 msgid "djangoStrings.departmentNotFound"
-msgstr "Ø§ÙÙØ³Ù ØºÙØ± ÙÙØ¬ÙØ¯"
+msgstr "القسم غير موجود"
 
 msgid "djangoStrings.slaPolicyNotFound"
-msgstr "Ø³ÙØ§Ø³Ø© SLA ØºÙØ± ÙÙØ¬ÙØ¯Ø©"
+msgstr "سياسة SLA غير موجودة"
 
 msgid "djangoStrings.escalationRuleNotFound"
-msgstr "ÙØ§Ø¹Ø¯Ø© Ø§ÙØªØµØ¹ÙØ¯ ØºÙØ± ÙÙØ¬ÙØ¯Ø©"
+msgstr "قاعدة التصعيد غير موجودة"
 
 msgid "djangoStrings.tagNotFound"
-msgstr "Ø§ÙÙØ³Ù ØºÙØ± ÙÙØ¬ÙØ¯"
+msgstr "الوسم غير موجود"
 
 msgid "djangoStrings.cannedResponseNotFound"
-msgstr "Ø§ÙØ±Ø¯ Ø§ÙØ¬Ø§ÙØ² ØºÙØ± ÙÙØ¬ÙØ¯"
+msgstr "الرد الجاهز غير موجود"
 
 msgid "djangoStrings.titleIsRequired"
-msgstr "Ø§ÙØ¹ÙÙØ§Ù ÙØ·ÙÙØ¨."
+msgstr "العنوان مطلوب."
 
 msgid "djangoStrings.inboundEmailProcessingIsDisabled"
-msgstr "ÙØ¹Ø§ÙØ¬Ø© Ø§ÙØ¨Ø±ÙØ¯ Ø§ÙÙØ§Ø±Ø¯ ÙØ¹Ø·ÙØ©."
+msgstr "معالجة البريد الوارد معطلة."
 
 msgid "djangoStrings.requestVerificationFailed"
-msgstr "ÙØ´Ù Ø§ÙØªØ­ÙÙ ÙÙ Ø§ÙØ·ÙØ¨."
+msgstr "فشل التحقق من الطلب."
 
 msgid "djangoStrings.newTicketPercentSubjectS"
-msgstr "ØªØ°ÙØ±Ø© Ø¬Ø¯ÙØ¯Ø©: {subject}"
+msgstr "تذكرة جديدة: {subject}"
 
 msgid "djangoStrings.newReplyOnPercentSubjectS"
-msgstr "Ø±Ø¯ Ø¬Ø¯ÙØ¯ Ø¹ÙÙ: {subject}"
+msgstr "رد جديد على: {subject}"
 
 msgid "djangoStrings.customerReplyOnPercentSubjectS"
-msgstr "Ø±Ø¯ Ø§ÙØ¹ÙÙÙ Ø¹ÙÙ: {subject}"
+msgstr "رد العميل على: {subject}"
 
 msgid "djangoStrings.ticketAssignedToYouPercentSubjectS"
-msgstr "ØªÙ ØªØ¹ÙÙÙ ØªØ°ÙØ±Ø© ÙÙ: {subject}"
+msgstr "تم تعيين تذكرة لك: {subject}"
 
 msgid "djangoStrings.statusUpdatedPercentSubjectS"
-msgstr "ØªÙ ØªØ­Ø¯ÙØ« Ø§ÙØ­Ø§ÙØ©: {subject}"
+msgstr "تم تحديث الحالة: {subject}"
 
 msgid "djangoStrings.percentBreachTypeSPercentSubjectS"
 msgstr "{breach_type}: {subject}"
 
 msgid "djangoStrings.checkAllOpenTicketsForSlaBreachesAndSendWarnings"
-msgstr "ÙØ­Øµ Ø¬ÙÙØ¹ Ø§ÙØªØ°Ø§ÙØ± Ø§ÙÙÙØªÙØ­Ø© ÙØ§ÙØªÙØ§ÙØ§Øª SLA ÙØ¥Ø±Ø³Ø§Ù ØªØ­Ø°ÙØ±Ø§Øª."
+msgstr "فحص جميع التذاكر المفتوحة لانتهاكات SLA وإرسال تحذيرات."
 
 msgid "djangoStrings.minutesBeforeSlaDeadlineToTriggerWarningDefault30"
-msgstr "Ø¯ÙØ§Ø¦Ù ÙØ¨Ù ÙÙØ¹Ø¯ SLA ÙØ¥Ø·ÙØ§Ù ØªØ­Ø°ÙØ± (Ø§ÙØªØ±Ø§Ø¶Ù: 30)"
+msgstr "دقائق قبل موعد SLA لإطلاق تحذير (افتراضي: 30)"
 
 msgid "djangoStrings.checkingSlaDeadlinesForAllOpenTickets"
-msgstr "Ø¬Ø§Ø±Ù ÙØ­Øµ ÙÙØ§Ø¹ÙØ¯ SLA ÙØ¬ÙÙØ¹ Ø§ÙØªØ°Ø§ÙØ± Ø§ÙÙÙØªÙØ­Ø©..."
+msgstr "جارٍ فحص مواعيد SLA لجميع التذاكر المفتوحة..."
 
 msgid "djangoStrings.slaCheckCompletePercentBreachedDBreachesDetectedPercentWarnedDWarningsSent"
-msgstr "Ø§ÙØªÙÙ ÙØ­Øµ SLA: ØªÙ Ø§ÙØªØ´Ø§Ù %(breached)d Ø§ÙØªÙØ§ÙØ ØªÙ Ø¥Ø±Ø³Ø§Ù %(warned)d ØªØ­Ø°ÙØ±."
+msgstr "اكتمل فحص SLA: تم اكتشاف %(breached)d انتهاك، تم إرسال %(warned)d تحذير."
 
 msgid "djangoStrings.autoCloseTicketsThatHaveBeenResolvedForAConfigurableNumberOfDays"
-msgstr "Ø¥ØºÙØ§Ù Ø§ÙØªØ°Ø§ÙØ± ØªÙÙØ§Ø¦ÙØ§ Ø§ÙØªÙ ØªÙ Ø­ÙÙØ§ ÙÙØ° Ø¹Ø¯Ø¯ ÙØ§Ø¨Ù ÙÙØªÙÙØ¦Ø© ÙÙ Ø§ÙØ£ÙØ§Ù."
+msgstr "إغلاق التذاكر تلقائيا التي تم حلها منذ عدد قابل للتهيئة من الأيام."
 
 msgid "djangoStrings.daysAfterResolutionToAutoCloseOverridesSetting"
-msgstr "Ø§ÙØ£ÙØ§Ù Ø¨Ø¹Ø¯ Ø§ÙØ­Ù ÙÙØ¥ØºÙØ§Ù Ø§ÙØªÙÙØ§Ø¦Ù (ÙØªØ¬Ø§ÙØ² Ø§ÙØ¥Ø¹Ø¯Ø§Ø¯)"
+msgstr "الأيام بعد الحل للإغلاق التلقائي (يتجاوز الإعداد)"
 
 msgid "djangoStrings.showWhatWouldBeClosedWithoutMakingChanges"
-msgstr "Ø¹Ø±Ø¶ ÙØ§ Ø³ÙØªÙ Ø¥ØºÙØ§ÙÙ Ø¯ÙÙ Ø¥Ø¬Ø±Ø§Ø¡ ØªØºÙÙØ±Ø§Øª"
+msgstr "عرض ما سيتم إغلاقه دون إجراء تغييرات"
 
 msgid "djangoStrings.dryRunWouldClosePercentCountDTicketsResolvedMoreThanPercentDaysDDaysAgo"
-msgstr "[ØªØ¬Ø±Ø¨Ø©] Ø³ÙØªÙ Ø¥ØºÙØ§Ù %(count)d ØªØ°ÙØ±Ø© ØªÙ Ø­ÙÙØ§ ÙÙØ° Ø£ÙØ«Ø± ÙÙ %(days)d ÙÙÙ."
+msgstr "[تجربة] سيتم إغلاق %(count)d تذكرة تم حلها منذ أكثر من %(days)d يوم."
 
 msgid "djangoStrings.noResolvedTicketsToAutoClose"
-msgstr "ÙØ§ ØªÙØ¬Ø¯ ØªØ°Ø§ÙØ± ÙØ­ÙÙÙØ© ÙÙØ¥ØºÙØ§Ù Ø§ÙØªÙÙØ§Ø¦Ù."
+msgstr "لا توجد تذاكر محلولة للإغلاق التلقائي."
 
 msgid "djangoStrings.autoClosedPercentCountDTicketsThatWereResolvedMoreThanPercentDaysDDaysAgo"
-msgstr "ØªÙ Ø¥ØºÙØ§Ù %(count)d ØªØ°ÙØ±Ø© ØªÙÙØ§Ø¦ÙØ§ ØªÙ Ø­ÙÙØ§ ÙÙØ° Ø£ÙØ«Ø± ÙÙ %(days)d ÙÙÙ."
+msgstr "تم إغلاق %(count)d تذكرة تلقائيا تم حلها منذ أكثر من %(days)d يوم."
 
 msgid "djangoStrings.evaluateAllActiveEscalationRulesAgainstOpenTickets"
-msgstr "ØªÙÙÙÙ Ø¬ÙÙØ¹ ÙÙØ§Ø¹Ø¯ Ø§ÙØªØµØ¹ÙØ¯ Ø§ÙÙØ´Ø·Ø© Ø¹ÙÙ Ø§ÙØªØ°Ø§ÙØ± Ø§ÙÙÙØªÙØ­Ø©."
+msgstr "تقييم جميع قواعد التصعيد النشطة على التذاكر المفتوحة."
 
 msgid "djangoStrings.evaluatingEscalationRules"
-msgstr "Ø¬Ø§Ø±Ù ØªÙÙÙÙ ÙÙØ§Ø¹Ø¯ Ø§ÙØªØµØ¹ÙØ¯..."
+msgstr "جارٍ تقييم قواعد التصعيد..."
 
 msgid "djangoStrings.escalationEvaluationCompletePercentCountDActionsTaken"
-msgstr "Ø§ÙØªÙÙ ØªÙÙÙÙ Ø§ÙØªØµØ¹ÙØ¯: ØªÙ Ø§ØªØ®Ø§Ø° %(count)d Ø¥Ø¬Ø±Ø§Ø¡."
+msgstr "اكتمل تقييم التصعيد: تم اتخاذ %(count)d إجراء."
 
 msgid "djangoStrings.newSupportTicketCreated"
-msgstr "ØªÙ Ø¥ÙØ´Ø§Ø¡ ØªØ°ÙØ±Ø© Ø¯Ø¹Ù Ø¬Ø¯ÙØ¯Ø©"
+msgstr "تم إنشاء تذكرة دعم جديدة"
 
 msgid "djangoStrings.yourSupportTicketHasBeenCreatedSuccessfully"
-msgstr "ØªÙ Ø¥ÙØ´Ø§Ø¡ ØªØ°ÙØ±Ø© Ø§ÙØ¯Ø¹Ù Ø¨ÙØ¬Ø§Ø­."
+msgstr "تم إنشاء تذكرة الدعم بنجاح."
 
 msgid "djangoStrings.reference"
-msgstr "Ø§ÙÙØ±Ø¬Ø¹:"
+msgstr "المرجع:"
 
 msgid "djangoStrings.subject"
-msgstr "Ø§ÙÙÙØ¶ÙØ¹:"
+msgstr "الموضوع:"
 
 msgid "djangoStrings.priority"
-msgstr "Ø§ÙØ£ÙÙÙÙØ©:"
+msgstr "الأولوية:"
 
 msgid "djangoStrings.status"
-msgstr "Ø§ÙØ­Ø§ÙØ©:"
+msgstr "الحالة:"
 
 msgid "djangoStrings.description"
-msgstr "Ø§ÙÙØµÙ:"
+msgstr "الوصف:"
 
 msgid "djangoStrings.ourTeamWillReviewYourTicketShortlyYouWillReceiveUpdatesAsYourTicketProgresses"
-msgstr "Ø³ÙÙÙÙ ÙØ±ÙÙÙØ§ Ø¨ÙØ±Ø§Ø¬Ø¹Ø© ØªØ°ÙØ±ØªÙ ÙØ±ÙØ¨Ø§. Ø³ØªØªÙÙÙ ØªØ­Ø¯ÙØ«Ø§Øª ÙØ¹ ØªÙØ¯Ù ØªØ°ÙØ±ØªÙ."
+msgstr "سيقوم فريقنا بمراجعة تذكرتك قريبا. ستتلقى تحديثات مع تقدم تذكرتك."
 
 msgid "djangoStrings.thisIsAnAutomatedMessageFromTheSupportSystemPleaseDoNotReplyDirectlyToThisEmail"
-msgstr "ÙØ°Ù Ø±Ø³Ø§ÙØ© ØªÙÙØ§Ø¦ÙØ© ÙÙ ÙØ¸Ø§Ù Ø§ÙØ¯Ø¹Ù. ÙØ±Ø¬Ù Ø¹Ø¯Ù Ø§ÙØ±Ø¯ ÙØ¨Ø§Ø´Ø±Ø© Ø¹ÙÙ ÙØ°Ø§ Ø§ÙØ¨Ø±ÙØ¯."
+msgstr "هذه رسالة تلقائية من نظام الدعم. يرجى عدم الرد مباشرة على هذا البريد."
 
 msgid "djangoStrings.newReplyOnTicket"
-msgstr "Ø±Ø¯ Ø¬Ø¯ÙØ¯ Ø¹ÙÙ Ø§ÙØªØ°ÙØ±Ø©"
+msgstr "رد جديد على التذكرة"
 
 msgid "djangoStrings.aNewReplyHasBeenAdded"
-msgstr "ØªÙØª Ø¥Ø¶Ø§ÙØ© Ø±Ø¯ Ø¬Ø¯ÙØ¯:"
+msgstr "تمت إضافة رد جديد:"
 
 msgid "djangoStrings.logInToYourAccountToViewTheFullConversationAndRespond"
-msgstr "Ø³Ø¬Ù Ø§ÙØ¯Ø®ÙÙ Ø¥ÙÙ Ø­Ø³Ø§Ø¨Ù ÙØ¹Ø±Ø¶ Ø§ÙÙØ­Ø§Ø¯Ø«Ø© Ø§ÙÙØ§ÙÙØ© ÙØ§ÙØ±Ø¯."
+msgstr "سجل الدخول إلى حسابك لعرض المحادثة الكاملة والرد."
 
 msgid "djangoStrings.ticketAssignedToYou"
-msgstr "ØªÙ ØªØ¹ÙÙÙ ØªØ°ÙØ±Ø© ÙÙ"
+msgstr "تم تعيين تذكرة لك"
 
 msgid "djangoStrings.aSupportTicketHasBeenAssignedToYou"
-msgstr "ØªÙ ØªØ¹ÙÙÙ ØªØ°ÙØ±Ø© Ø¯Ø¹Ù ÙÙ."
+msgstr "تم تعيين تذكرة دعم لك."
 
 msgid "djangoStrings.department"
-msgstr "Ø§ÙÙØ³Ù:"
+msgstr "القسم:"
 
 msgid "djangoStrings.pleaseReviewAndRespondToThisTicketAtYourEarliestConvenience"
-msgstr "ÙØ±Ø¬Ù Ø§ÙÙØ±Ø§Ø¬Ø¹Ø© ÙØ§ÙØ±Ø¯ Ø¹ÙÙ ÙØ°Ù Ø§ÙØªØ°ÙØ±Ø© ÙÙ Ø£ÙØ±Ø¨ ÙÙØª."
+msgstr "يرجى المراجعة والرد على هذه التذكرة في أقرب وقت."
 
 msgid "djangoStrings.thisIsAnAutomatedMessageFromTheSupportSystem"
-msgstr "ÙØ°Ù Ø±Ø³Ø§ÙØ© ØªÙÙØ§Ø¦ÙØ© ÙÙ ÙØ¸Ø§Ù Ø§ÙØ¯Ø¹Ù."
+msgstr "هذه رسالة تلقائية من نظام الدعم."
 
 msgid "djangoStrings.ticketStatusUpdated"
-msgstr "ØªÙ ØªØ­Ø¯ÙØ« Ø­Ø§ÙØ© Ø§ÙØªØ°ÙØ±Ø©"
+msgstr "تم تحديث حالة التذكرة"
 
 msgid "djangoStrings.logInToYourAccountToViewTheFullDetailsOfYourTicket"
-msgstr "Ø³Ø¬Ù Ø§ÙØ¯Ø®ÙÙ Ø¥ÙÙ Ø­Ø³Ø§Ø¨Ù ÙØ¹Ø±Ø¶ Ø¬ÙÙØ¹ ØªÙØ§ØµÙÙ ØªØ°ÙØ±ØªÙ."
+msgstr "سجل الدخول إلى حسابك لعرض جميع تفاصيل تذكرتك."
 
 msgid "djangoStrings.slaBreachAlert"
-msgstr "ØªÙØ¨ÙÙ Ø§ÙØªÙØ§Ù SLA"
+msgstr "تنبيه انتهاك SLA"
 
 msgid "djangoStrings.breachType"
-msgstr "ÙÙØ¹ Ø§ÙØ§ÙØªÙØ§Ù:"
+msgstr "نوع الانتهاك:"
 
 msgid "djangoStrings.assignedTo"
-msgstr "ÙØ¹ÙÙÙÙ Ø¥ÙÙ:"
+msgstr "معيَّن إلى:"
 
 msgid "djangoStrings.immediateActionIsRequired"
-msgstr "ÙØªØ·ÙØ¨ Ø¥Ø¬Ø±Ø§Ø¡ ÙÙØ±Ù."
+msgstr "يتطلب إجراء فوري."
 
 msgid "djangoStrings.pleaseReviewThisTicketAndTakeAppropriateAction"
-msgstr "ÙØ±Ø¬Ù ÙØ±Ø§Ø¬Ø¹Ø© ÙØ°Ù Ø§ÙØªØ°ÙØ±Ø© ÙØ§ØªØ®Ø§Ø° Ø§ÙØ¥Ø¬Ø±Ø§Ø¡ Ø§ÙÙÙØ§Ø³Ø¨."
+msgstr "يرجى مراجعة هذه التذكرة واتخاذ الإجراء المناسب."
 
 msgid "djangoStrings.thisIsAnAutomatedSlaMonitoringAlertFromTheSupportSystem"
-msgstr "ÙØ°Ø§ ØªÙØ¨ÙÙ ÙØ±Ø§ÙØ¨Ø© SLA ØªÙÙØ§Ø¦Ù ÙÙ ÙØ¸Ø§Ù Ø§ÙØ¯Ø¹Ù."
+msgstr "هذا تنبيه مراقبة SLA تلقائي من نظام الدعم."
 
 msgid "djangoStrings.ticketEscalated"
-msgstr "ØªÙ ØªØµØ¹ÙØ¯ Ø§ÙØªØ°ÙØ±Ø©"
+msgstr "تم تصعيد التذكرة"
 
 msgid "djangoStrings.reason"
-msgstr "Ø§ÙØ³Ø¨Ø¨:"
+msgstr "السبب:"
 
 msgid "djangoStrings.thisTicketRequiresImmediateAttentionPleaseReviewAndTakeAction"
-msgstr "ØªØªØ·ÙØ¨ ÙØ°Ù Ø§ÙØªØ°ÙØ±Ø© Ø§ÙØªÙØ§ÙØ§ ÙÙØ±ÙØ§. ÙØ±Ø¬Ù Ø§ÙÙØ±Ø§Ø¬Ø¹Ø© ÙØ§ØªØ®Ø§Ø° Ø¥Ø¬Ø±Ø§Ø¡."
+msgstr "تتطلب هذه التذكرة اهتماما فوريا. يرجى المراجعة واتخاذ إجراء."
 
 msgid "djangoStrings.thisIsAnAutomatedEscalationAlertFromTheSupportSystem"
-msgstr "ÙØ°Ø§ ØªÙØ¨ÙÙ ØªØµØ¹ÙØ¯ ØªÙÙØ§Ø¦Ù ÙÙ ÙØ¸Ø§Ù Ø§ÙØ¯Ø¹Ù."
+msgstr "هذا تنبيه تصعيد تلقائي من نظام الدعم."
 
 msgid "djangoStrings.ticketResolved"
-msgstr "ØªÙ Ø­Ù Ø§ÙØªØ°ÙØ±Ø©"
+msgstr "تم حل التذكرة"
 
 msgid "djangoStrings.ifYouBelieveThisIssueIsNotFullyResolvedYouCanReopenTheTicketByLoggingIntoYourAccount"
-msgstr "Ø¥Ø°Ø§ ÙÙØª ØªØ¹ØªÙØ¯ Ø£Ù ÙØ°Ù Ø§ÙÙØ´ÙÙØ© ÙÙ ØªÙØ­Ù Ø¨Ø§ÙÙØ§ÙÙØ ÙÙÙÙÙ Ø¥Ø¹Ø§Ø¯Ø© ÙØªØ­ Ø§ÙØªØ°ÙØ±Ø© Ø¨ØªØ³Ø¬ÙÙ Ø§ÙØ¯Ø®ÙÙ."
+msgstr "إذا كنت تعتقد أن هذه المشكلة لم تُحل بالكامل، يمكنك إعادة فتح التذكرة بتسجيل الدخول."
 
 msgid "djangoStrings.thankYouForReachingOutToUsWeHopeWeWereAbleToHelp"
-msgstr "Ø´ÙØ±Ø§ ÙØªÙØ§ØµÙÙ ÙØ¹ÙØ§. ÙØ£ÙÙ Ø£ÙÙØ§ ØªÙÙÙØ§ ÙÙ ÙØ³Ø§Ø¹Ø¯ØªÙ!"
+msgstr "شكرا لتواصلك معنا. نأمل أننا تمكنا من مساعدتك!"
 
 msgid "djangoStrings.escalatedSupport"
-msgstr "Ø§ÙØ¯Ø¹Ù Ø§ÙÙØªØµØ§Ø¹Ø¯"
+msgstr "الدعم المتصاعد"
 
 msgid "wordpressStrings.percent1SOfPercent2S"
 msgstr "{arg1} of {arg2}"
@@ -4440,7 +4440,7 @@ msgid "wordpressStrings.assignToAgent"
 msgstr "Assign to Agent"
 
 msgid "wordpressStrings.assigned"
-msgstr "ØªÙ Ø§ÙØªØ¹ÙÙÙ"
+msgstr "تم التعيين"
 
 msgid "wordpressStrings.assignedUnassigned"
 msgstr "Assigned / Unassigned"
@@ -4551,7 +4551,7 @@ msgid "wordpressStrings.closeTicket"
 msgstr "Close Ticket"
 
 msgid "wordpressStrings.closed"
-msgstr "ÙØºÙÙ"
+msgstr "مغلق"
 
 msgid "wordpressStrings.closede23070"
 msgstr "Closed:"
@@ -4605,7 +4605,7 @@ msgid "wordpressStrings.created0c78da"
 msgstr "Created:"
 
 msgid "wordpressStrings.critical"
-msgstr "Ø­Ø±Ø¬"
+msgstr "حرج"
 
 msgid "wordpressStrings.dark"
 msgstr "Dark"
@@ -4710,7 +4710,7 @@ msgid "wordpressStrings.enterConditionsAsAJsonArrayEachConditionShouldHaveFieldO
 msgstr "Enter conditions as a JSON array. Each condition should have \\\"field\\\", \\\"operator\\\", and \\\"value\\\" keys."
 
 msgid "wordpressStrings.escalated"
-msgstr "ÙÙØµØ¹ÙÙØ¯"
+msgstr "مُصعَّد"
 
 msgid "wordpressStrings.escalatedSettings"
 msgstr "Escalated Settings"
@@ -4818,7 +4818,7 @@ msgid "wordpressStrings.guestTicketsAreNotAvailable"
 msgstr "Guest tickets are not available."
 
 msgid "wordpressStrings.high"
-msgstr "ÙØ±ØªÙØ¹"
+msgstr "مرتفع"
 
 msgid "wordpressStrings.hoursSinceAssigned"
 msgstr "Hours Since Assigned"
@@ -4845,7 +4845,7 @@ msgid "wordpressStrings.ifUncheckedOnlyYouCanUseThisMacro"
 msgstr "If unchecked, only you can use this macro."
 
 msgid "wordpressStrings.inProgress"
-msgstr "ÙÙØ¯ Ø§ÙØªÙÙÙØ°"
+msgstr "قيد التنفيذ"
 
 msgid "wordpressStrings.inboundEmail"
 msgstr "Inbound Email"
@@ -4905,7 +4905,7 @@ msgid "wordpressStrings.light"
 msgstr "Light"
 
 msgid "wordpressStrings.low"
-msgstr "ÙÙØ®ÙØ¶"
+msgstr "منخفض"
 
 msgid "wordpressStrings.lowerNumbersExecuteFirst"
 msgstr "Lower numbers execute first."
@@ -4944,7 +4944,7 @@ msgid "wordpressStrings.maximumFileSizeForAttachmentsInKilobytes1024010Mb"
 msgstr "Maximum file size for attachments in kilobytes (10240 = 10 MB)."
 
 msgid "wordpressStrings.medium"
-msgstr "ÙØªÙØ³Ø·"
+msgstr "متوسط"
 
 msgid "wordpressStrings.myTickets"
 msgstr "My Tickets"
@@ -5031,7 +5031,7 @@ msgid "wordpressStrings.numberOfDaysAfterWhichResolvedTicketsAreAutomaticallyClo
 msgstr "Number of days after which resolved tickets are automatically closed."
 
 msgid "wordpressStrings.open"
-msgstr "ÙÙØªÙØ­"
+msgstr "مفتوح"
 
 msgid "wordpressStrings.openTickets"
 msgstr "Open Tickets"
@@ -5136,7 +5136,7 @@ msgid "wordpressStrings.referencePercentS"
 msgstr "Reference: {value}"
 
 msgid "wordpressStrings.reopened"
-msgstr "Ø£ÙØ¹ÙØ¯ ÙØªØ­Ù"
+msgstr "أُعيد فتحه"
 
 msgid "wordpressStrings.replied"
 msgstr "Replied"
@@ -5172,7 +5172,7 @@ msgid "wordpressStrings.resolutionSlaBreached"
 msgstr "Resolution SLA breached"
 
 msgid "wordpressStrings.resolved"
-msgstr "ØªÙ Ø§ÙØ­Ù"
+msgstr "تم الحل"
 
 msgid "wordpressStrings.resolved5a8b9c"
 msgstr "Resolved:"
@@ -5427,7 +5427,7 @@ msgid "wordpressStrings.urlToSendWebhookNotificationsForTicketEvents"
 msgstr "URL to send webhook notifications for ticket events."
 
 msgid "wordpressStrings.unassignede57016"
-msgstr "ØºÙØ± ÙØ¹ÙÙÙÙ"
+msgstr "غير معيَّن"
 
 msgid "wordpressStrings.unauthorized"
 msgstr "Unauthorized."
@@ -5469,7 +5469,7 @@ msgid "wordpressStrings.updated"
 msgstr "Updated:"
 
 msgid "wordpressStrings.urgent"
-msgstr "Ø¹Ø§Ø¬Ù"
+msgstr "عاجل"
 
 msgid "wordpressStrings.user"
 msgstr "User"
@@ -5493,10 +5493,10 @@ msgid "wordpressStrings.visibility"
 msgstr "Visibility"
 
 msgid "wordpressStrings.waitingOnAgent"
-msgstr "Ø¨Ø§ÙØªØ¸Ø§Ø± Ø§ÙÙÙÙÙ"
+msgstr "بانتظار الوكيل"
 
 msgid "wordpressStrings.waitingOnCustomer"
-msgstr "Ø¨Ø§ÙØªØ¸Ø§Ø± Ø§ÙØ¹ÙÙÙ"
+msgstr "بانتظار العميل"
 
 msgid "wordpressStrings.webhookSecret"
 msgstr "Webhook Secret"
